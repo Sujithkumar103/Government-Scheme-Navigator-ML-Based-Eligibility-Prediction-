@@ -1,0 +1,1996 @@
+# Translations template for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-04-02 19:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: auth.py:57
+msgid "Registration successful! Welcome to Government Schemes Finder."
+msgstr ""
+
+#: auth.py:68
+msgid "An error occurred during registration. Please try again."
+msgstr ""
+
+#: auth.py:70 templates/auth/register.html:3 templates/base.html:85
+#: templates/base.html:144
+msgid "Register"
+msgstr ""
+
+#: auth.py:86
+msgid "This account has been deactivated. Please contact support."
+msgstr ""
+
+#: auth.py:103
+msgid "Invalid email or password"
+msgstr ""
+
+#: auth.py:105 templates/auth/login.html:3 templates/base.html:80
+#: templates/base.html:143
+msgid "Login"
+msgstr ""
+
+#: auth.py:111
+msgid "You have been logged out."
+msgstr ""
+
+#: auth.py:118 auth.py:127 auth.py:169
+msgid "Your email is already verified!"
+msgstr ""
+
+#: auth.py:121 templates/auth/verify_email.html:11
+msgid "Verify Your Email"
+msgstr ""
+
+#: auth.py:134
+msgid "Invalid or expired verification link."
+msgstr ""
+
+#: auth.py:138
+msgid "This verification link has expired. Please request a new one."
+msgstr ""
+
+#: auth.py:145 auth.py:326
+msgid "User not found."
+msgstr ""
+
+#: auth.py:157
+msgid "Email verified successfully!"
+msgstr ""
+
+#: auth.py:174
+msgid "Verification email sent. Please check your inbox."
+msgstr ""
+
+#: auth.py:176
+msgid "Failed to send verification email. Please try again later."
+msgstr ""
+
+#: auth.py:182 templates/auth/verify_email.html:35
+msgid "Resend Verification Email"
+msgstr ""
+
+#: auth.py:188 auth.py:211
+msgid "Your mobile number is already verified!"
+msgstr ""
+
+#: auth.py:196
+msgid "OTP sent to your mobile number."
+msgstr ""
+
+#: auth.py:199
+msgid "Failed to send OTP. Please try again later."
+msgstr ""
+
+#: auth.py:205 auth.py:245
+msgid "Verify Your Mobile"
+msgstr ""
+
+#: auth.py:220
+msgid "No OTP request found. Please request a new OTP."
+msgstr ""
+
+#: auth.py:224
+msgid "OTP has expired. Please request a new one."
+msgstr ""
+
+#: auth.py:233
+msgid "Mobile number verified successfully!"
+msgstr ""
+
+#: auth.py:239
+msgid "Invalid OTP. Please try again."
+msgstr ""
+
+#: auth.py:251
+msgid "Your Aadhar number is already saved!"
+msgstr ""
+
+#: auth.py:266
+msgid "Aadhar number saved successfully!"
+msgstr ""
+
+#: auth.py:271 templates/auth/verify_aadhar.html:11
+msgid "Add Your Aadhar Number"
+msgstr ""
+
+#: auth.py:278 templates/auth/verification_success.html:3
+msgid "Verification Complete"
+msgstr ""
+
+#: auth.py:295
+msgid "Password reset instructions have been sent to your email."
+msgstr ""
+
+#: auth.py:297
+msgid "Failed to send password reset email. Please try again later."
+msgstr ""
+
+#: auth.py:300
+msgid "If this email is registered, password reset instructions will be sent."
+msgstr ""
+
+#: auth.py:304 templates/auth/forgot_password.html:3
+msgid "Forgot Password"
+msgstr ""
+
+#: auth.py:315
+msgid "Invalid or expired password reset link."
+msgstr ""
+
+#: auth.py:319
+msgid "This password reset link has expired. Please request a new one."
+msgstr ""
+
+#: auth.py:337
+msgid "Your password has been reset. You can now log in with your new password."
+msgstr ""
+
+#: auth.py:340 templates/auth/reset_password.html:3
+msgid "Reset Password"
+msgstr ""
+
+#: auth.py:353
+msgid "Profile updated successfully."
+msgstr ""
+
+#: auth.py:361 templates/auth/profile.html:3 templates/base.html:59
+#: templates/base.html:138
+msgid "My Profile"
+msgstr ""
+
+#: auth.py:372
+msgid "Password changed successfully."
+msgstr ""
+
+#: auth.py:374
+msgid "Current password is incorrect."
+msgstr ""
+
+#: attached_assets/routes.py:72 routes.py:79 routes_bp.py:80
+msgid "You need to be logged in as admin to access this page"
+msgstr ""
+
+#: attached_assets/routes.py:108 routes.py:115 routes_bp.py:116
+msgid "Language changed successfully"
+msgstr ""
+
+#: attached_assets/routes.py:110 routes.py:117 routes_bp.py:118
+msgid "Language not supported"
+msgstr ""
+
+#: attached_assets/routes.py:200 routes.py:207 routes_bp.py:208
+msgid "Subscription Confirmation - Government Schemes Finder"
+msgstr ""
+
+#: attached_assets/routes.py:203 routes.py:210 routes_bp.py:211
+#, python-format
+msgid ""
+"Thank you for subscribing to Government Schemes Finder!\n"
+"                    \n"
+"We will notify you when new schemes matching your profile are added.\n"
+"\n"
+"Your profile details:\n"
+"- Name: %(name)s\n"
+"- Age: %(age)s\n"
+"- State: %(state)s\n"
+"- Annual Income: ₹%(salary)s\n"
+"- Marital Status: %(marital_status)s\n"
+"\n"
+"You can unsubscribe at any time by clicking the unsubscribe link in our "
+"emails.\n"
+"\n"
+"Regards,\n"
+"Government Schemes Finder Team\n"
+msgstr ""
+
+#: attached_assets/routes.py:221 routes.py:228 routes_bp.py:229
+#, python-format
+msgid ""
+"\n"
+"                    <div style=\"font-family: Arial, sans-serif; max-"
+"width: 600px; margin: 0 auto;\">\n"
+"                        <h2 style=\"color: #3e67b1;\">Thank you for "
+"subscribing to Government Schemes Finder!</h2>\n"
+"                        \n"
+"                        <p>We will notify you when new schemes matching "
+"your profile are added.</p>\n"
+"                        \n"
+"                        <div style=\"background-color: #f5f5f5; padding: "
+"15px; border-left: 4px solid #3e67b1; margin: 15px 0;\">\n"
+"                            <h3 style=\"color: #3e67b1; margin-top: "
+"0;\">Your Profile Details</h3>\n"
+"                            <ul>\n"
+"                                <li><strong>Name:</strong> %(name)s</li>\n"
+"                                <li><strong>Age:</strong> %(age)s</li>\n"
+"                                <li><strong>State:</strong> "
+"%(state)s</li>\n"
+"                                <li><strong>Annual Income:</strong> "
+"₹%(salary)s</li>\n"
+"                                <li><strong>Marital Status:</strong> "
+"%(marital_status)s</li>\n"
+"                            </ul>\n"
+"                        </div>\n"
+"                        \n"
+"                        <p>You can unsubscribe at any time by clicking "
+"the unsubscribe link in our emails.</p>\n"
+"                        \n"
+"                        <p style=\"margin-top: "
+"30px;\">Regards,<br>Government Schemes Finder Team</p>\n"
+"                    </div>\n"
+"                    "
+msgstr ""
+
+#: attached_assets/routes.py:263 routes.py:270 routes_bp.py:271
+msgid "There was an error saving your subscription. Please try again later."
+msgstr ""
+
+#: attached_assets/routes.py:301 routes.py:308 routes_bp.py:309
+msgid "Login successful"
+msgstr ""
+
+#: attached_assets/routes.py:304 routes.py:311 routes_bp.py:312
+msgid "Invalid username or password"
+msgstr ""
+
+#: attached_assets/routes.py:311 routes.py:318 routes_bp.py:319
+msgid "You have been logged out"
+msgstr ""
+
+#: attached_assets/routes.py:358 routes.py:365 routes_bp.py:366
+#, python-format
+msgid "Scheme added successfully. %(count)s eligible subscribers were notified."
+msgstr ""
+
+#: attached_assets/routes.py:360 routes.py:367 routes_bp.py:368
+msgid ""
+"Scheme added successfully. No eligible subscribers were found for "
+"notification."
+msgstr ""
+
+#: attached_assets/routes.py:363 routes.py:370 routes_bp.py:371
+msgid "Scheme added successfully. There are no active subscribers in the system."
+msgstr ""
+
+#: attached_assets/routes.py:374 routes.py:381 routes_bp.py:382
+msgid "An error occurred while adding the scheme. Please try again."
+msgstr ""
+
+#: attached_assets/routes.py:408 routes.py:415 routes_bp.py:408
+msgid "Scheme updated successfully"
+msgstr ""
+
+#: attached_assets/routes.py:426 routes.py:433 routes_bp.py:433
+msgid "Scheme deleted successfully"
+msgstr ""
+
+#: attached_assets/routes.py:528 routes.py:535
+msgid "New Eligible Scheme Notification - Government Schemes Finder"
+msgstr ""
+
+#: attached_assets/routes.py:531 routes.py:538
+#, python-format
+msgid ""
+"Dear %(name)s,\n"
+"\n"
+"We are pleased to inform you that a new government scheme you may be "
+"eligible for has been added:\n"
+"\n"
+"%(scheme_name)s\n"
+"%(scheme_description)s\n"
+"\n"
+"Department: %(department)s\n"
+"Website: %(website)s\n"
+"View Scheme Details: %(scheme_details_url)s\n"
+"\n"
+msgstr ""
+
+#: attached_assets/routes.py:553 routes.py:560
+msgid "Benefits:\n"
+msgstr ""
+
+#: attached_assets/routes.py:561 routes.py:568
+msgid "Required Documents:\n"
+msgstr ""
+
+#: attached_assets/routes.py:567 routes.py:574
+msgid ""
+"To learn more about this scheme and your eligibility, please visit our "
+"website.\n"
+"\n"
+"Regards,\n"
+"Government Schemes Finder Team\n"
+msgstr ""
+
+#: attached_assets/routes.py:573 routes.py:580
+#, python-format
+msgid ""
+"\n"
+"                <div style=\"font-family: Arial, sans-serif; max-width: "
+"600px; margin: 0 auto;\">\n"
+"                    <h2 style=\"color: #3e67b1;\">New Eligible Government"
+" Scheme Notification</h2>\n"
+"                    <p>Dear <strong>%(name)s</strong>,</p>\n"
+"                    \n"
+"                    <p>We are pleased to inform you that a new government"
+" scheme you may be eligible for has been added:</p>\n"
+"                    \n"
+"                    <div style=\"background-color: #f5f5f5; padding: "
+"15px; border-left: 4px solid #3e67b1; margin: 15px 0;\">\n"
+"                        <h3 style=\"color: #3e67b1; margin-top: "
+"0;\">%(scheme_name)s</h3>\n"
+"                        <p>%(scheme_description)s</p>\n"
+"                        \n"
+"                        <p><strong>Department:</strong> "
+"%(department)s</p>\n"
+"                        <p><strong>Website:</strong> <a "
+"href=\"%(website)s\" style=\"color: #3e67b1;\">%(website)s</a></p>\n"
+"                        <p><a href=\"%(scheme_details_url)s\" "
+"style=\"display: inline-block; background-color: #3e67b1; color: white; "
+"padding: 10px 15px; text-decoration: none; border-radius: 4px; margin-"
+"top: 10px;\">View Scheme Details</a></p>\n"
+"                    </div>\n"
+"                "
+msgstr ""
+
+#: attached_assets/routes.py:601 routes.py:608
+msgid ""
+"\n"
+"                        <div style=\"background-color: #ebf7f0; padding: "
+"15px; border-left: 4px solid #28a745; margin: 15px 0;\">\n"
+"                            <h4 style=\"color: #28a745; margin-top: "
+"0;\">Benefits</h4>\n"
+"                            <ul style=\"margin-bottom: 0;\">\n"
+"                        "
+msgstr ""
+
+#: attached_assets/routes.py:619 routes.py:626
+msgid ""
+"\n"
+"                        <div style=\"background-color: #fff3ec; padding: "
+"15px; border-left: 4px solid #fd7e14; margin: 15px 0;\">\n"
+"                            <h4 style=\"color: #fd7e14; margin-top: "
+"0;\">Required Documents</h4>\n"
+"                            <ul style=\"margin-bottom: 0;\">\n"
+"                        "
+msgstr ""
+
+#: attached_assets/routes.py:634 routes.py:641
+msgid ""
+"\n"
+"                    <p>To learn more about this scheme and your "
+"eligibility, please visit our website.</p>\n"
+"                    \n"
+"                    <p style=\"margin-top: 30px;\">Regards,<br>Government"
+" Schemes Finder Team</p>\n"
+"                </div>\n"
+"                "
+msgstr ""
+
+#: routes_bp.py:419
+msgid "An error occurred while updating the scheme. Please try again."
+msgstr ""
+
+#: routes_bp.py:466
+msgid "No email logs found"
+msgstr ""
+
+#: routes_bp.py:470
+msgid "Error reading email logs"
+msgstr ""
+
+#: routes_bp.py:553
+#, python-format
+msgid "New Government Scheme Available - %(scheme_name)s"
+msgstr ""
+
+#: routes_bp.py:556
+#, python-format
+msgid ""
+"Hello %(name)s,\n"
+"\n"
+"Based on your profile, you may be eligible for a new government scheme:\n"
+"\n"
+"%(scheme_name)s\n"
+"\n"
+"Description: %(description)s\n"
+"\n"
+"Benefits:\n"
+"%(benefits)s\n"
+"\n"
+"Required Documents:\n"
+"%(documents)s\n"
+"\n"
+"For more information, visit: %(website)s\n"
+"\n"
+"To apply, visit your nearest government office or use the online "
+"application portal.\n"
+"\n"
+"Regards,\n"
+"Government Schemes Finder Team\n"
+msgstr ""
+
+#: routes_bp.py:580 routes_bp.py:581 routes_bp.py:615 routes_bp.py:616
+msgid "Not specified"
+msgstr ""
+
+#: routes_bp.py:582 routes_bp.py:617
+msgid "Not available"
+msgstr ""
+
+#: routes_bp.py:586
+#, python-format
+msgid ""
+"\n"
+"                <div style=\"font-family: Arial, sans-serif; max-width: "
+"600px; margin: 0 auto;\">\n"
+"                    <h2 style=\"color: #3e67b1;\">New Government Scheme "
+"Available</h2>\n"
+"                    \n"
+"                    <p>Hello %(name)s,</p>\n"
+"                    \n"
+"                    <p>Based on your profile, you may be eligible for a "
+"new government scheme:</p>\n"
+"                    \n"
+"                    <div style=\"background-color: #f5f5f5; padding: "
+"15px; border-left: 4px solid #3e67b1; margin: 15px 0;\">\n"
+"                        <h3 style=\"color: #3e67b1; margin-top: "
+"0;\">%(scheme_name)s</h3>\n"
+"                        <p><strong>Description:</strong> "
+"%(description)s</p>\n"
+"                        \n"
+"                        <h4 style=\"color: #3e67b1;\">Benefits:</h4>\n"
+"                        <p>%(benefits)s</p>\n"
+"                        \n"
+"                        <h4 style=\"color: #3e67b1;\">Required "
+"Documents:</h4>\n"
+"                        <p>%(documents)s</p>\n"
+"                        \n"
+"                        <p><strong>For more information, visit:</strong> "
+"<a href=\"%(website)s\">%(website)s</a></p>\n"
+"                    </div>\n"
+"                    \n"
+"                    <p>To apply, visit your nearest government office or "
+"use the online application portal.</p>\n"
+"                    \n"
+"                    <p style=\"margin-top: 30px;\">Regards,<br>Government"
+" Schemes Finder Team</p>\n"
+"                </div>\n"
+"                "
+msgstr ""
+
+#: templates/admin/add_scheme.html:3 templates/admin/dashboard.html:3
+#: templates/admin/edit_scheme.html:3 templates/admin/login.html:3
+#: templates/auth/email_sent.html:3 templates/auth/forgot_password.html:3
+#: templates/auth/login.html:3 templates/auth/profile.html:3
+#: templates/auth/register.html:3 templates/auth/reset_password.html:3
+#: templates/auth/verification_success.html:3
+#: templates/auth/verify_aadhar.html:3 templates/auth/verify_email.html:3
+#: templates/auth/verify_mobile.html:3 templates/base.html:32
+#: templates/government_offices_map.html:3 templates/index.html:3
+#: templates/results.html:3 templates/scheme_details.html:3
+#: templates/scheme_types.html:3 templates/user_form.html:3
+msgid "Indian Government Schemes Finder"
+msgstr ""
+
+#: templates/auth/profile.html:21 templates/base.html:41
+#: templates/base.html:135
+msgid "Home"
+msgstr ""
+
+#: templates/base.html:46
+msgid "Find Offices"
+msgstr ""
+
+#: templates/admin/base.html:7 templates/admin/dashboard.html:3
+#: templates/admin/dashboard.html:10 templates/admin/email_logs.html:3
+#: templates/base.html:65 templates/base.html:140
+msgid "Admin Dashboard"
+msgstr ""
+
+#: templates/admin/dashboard.html:12 templates/base.html:72
+msgid "Logout"
+msgstr ""
+
+#: templates/base.html:91
+msgid "Language"
+msgstr ""
+
+#: templates/base.html:129
+msgid "About Government Schemes Finder"
+msgstr ""
+
+#: templates/base.html:130
+msgid ""
+"A tool to help Indian citizens find eligible government schemes based on "
+"their personal information."
+msgstr ""
+
+#: templates/base.html:133
+msgid "Quick Links"
+msgstr ""
+
+#: templates/base.html:136
+msgid "Find Government Offices"
+msgstr ""
+
+#: templates/base.html:149
+msgid "Connect With Us"
+msgstr ""
+
+#: templates/base.html:159
+msgid "Government Schemes Finder. All rights reserved."
+msgstr ""
+
+#: templates/base.html:178
+msgid "Install App"
+msgstr ""
+
+#: templates/base.html:182
+msgid "Install our app for offline use and faster access!"
+msgstr ""
+
+#: templates/base.html:184
+msgid "Install"
+msgstr ""
+
+#: templates/government_offices_map.html:3
+#: templates/government_offices_map.html:10 templates/results.html:147
+#: templates/scheme_details.html:201
+msgid "Find Nearby Government Offices"
+msgstr ""
+
+#: templates/government_offices_map.html:17
+msgid ""
+"Use this map to find nearby government offices where you can apply for "
+"various schemes. You can search by address or use your current location."
+msgstr ""
+
+#: templates/government_offices_map.html:23
+msgid "Enter Your Address or City"
+msgstr ""
+
+#: templates/government_offices_map.html:25
+msgid "Enter address, locality, or city"
+msgstr ""
+
+#: templates/government_offices_map.html:27
+msgid "Search"
+msgstr ""
+
+#: templates/government_offices_map.html:33
+msgid "Office Type"
+msgstr ""
+
+#: templates/government_offices_map.html:35
+msgid "All Government Offices"
+msgstr ""
+
+#: templates/government_offices_map.html:36
+msgid "Agriculture Department"
+msgstr ""
+
+#: templates/government_offices_map.html:37
+msgid "Health Department"
+msgstr ""
+
+#: templates/government_offices_map.html:38
+msgid "Education Department"
+msgstr ""
+
+#: templates/government_offices_map.html:39
+msgid "Social Welfare Department"
+msgstr ""
+
+#: templates/government_offices_map.html:40
+msgid "Employment Department"
+msgstr ""
+
+#: templates/government_offices_map.html:41
+msgid "Housing Department"
+msgstr ""
+
+#: templates/government_offices_map.html:42
+msgid "Ration Shops (PDS)"
+msgstr ""
+
+#: templates/government_offices_map.html:43
+msgid "Registration Offices"
+msgstr ""
+
+#: templates/government_offices_map.html:44
+msgid "Revenue Offices"
+msgstr ""
+
+#: templates/government_offices_map.html:49
+msgid "Search Radius"
+msgstr ""
+
+#: templates/government_offices_map.html:51
+#: templates/government_offices_map.html:52
+#: templates/government_offices_map.html:53
+#: templates/government_offices_map.html:54
+msgid "kilometers"
+msgstr ""
+
+#: templates/government_offices_map.html:60
+msgid "Use My Current Location"
+msgstr ""
+
+#: templates/government_offices_map.html:76
+msgid "Government Offices Search Results"
+msgstr ""
+
+#: templates/government_offices_map.html:82
+msgid "Search for government offices using the form above to see results here."
+msgstr ""
+
+#: templates/government_offices_map.html:98
+msgid "How to Apply for Schemes at Government Offices"
+msgstr ""
+
+#: templates/government_offices_map.html:103
+msgid "Documents Required"
+msgstr ""
+
+#: templates/admin/add_scheme.html:174 templates/admin/edit_scheme.html:174
+#: templates/government_offices_map.html:106
+msgid "Aadhaar Card"
+msgstr ""
+
+#: templates/admin/add_scheme.html:175 templates/admin/edit_scheme.html:175
+#: templates/government_offices_map.html:109
+msgid "Income Certificate"
+msgstr ""
+
+#: templates/government_offices_map.html:112
+msgid "Residence Proof"
+msgstr ""
+
+#: templates/admin/add_scheme.html:177 templates/admin/edit_scheme.html:177
+#: templates/government_offices_map.html:115
+msgid "Bank Account Details"
+msgstr ""
+
+#: templates/government_offices_map.html:118
+msgid "Passport Size Photos"
+msgstr ""
+
+#: templates/government_offices_map.html:123
+msgid "Application Process"
+msgstr ""
+
+#: templates/government_offices_map.html:127
+msgid "Visit the Appropriate Department"
+msgstr ""
+
+#: templates/government_offices_map.html:128
+msgid "Based on the scheme category, visit the respective department office"
+msgstr ""
+
+#: templates/government_offices_map.html:133
+msgid "Collect Application Form"
+msgstr ""
+
+#: templates/government_offices_map.html:134
+msgid "Get the scheme-specific application form from the office"
+msgstr ""
+
+#: templates/government_offices_map.html:139
+msgid "Submit Completed Form"
+msgstr ""
+
+#: templates/government_offices_map.html:140
+msgid "Fill the form with accurate details and attach required documents"
+msgstr ""
+
+#: templates/government_offices_map.html:145
+msgid "Verification Process"
+msgstr ""
+
+#: templates/government_offices_map.html:146
+msgid "Your application will be verified by the department"
+msgstr ""
+
+#: templates/government_offices_map.html:151
+msgid "Receive Benefits"
+msgstr ""
+
+#: templates/government_offices_map.html:152
+msgid "After approval, you will start receiving scheme benefits"
+msgstr ""
+
+#: templates/auth/verification_success.html:87 templates/index.html:3
+msgid "Find Government Schemes"
+msgstr ""
+
+#: templates/index.html:10
+msgid "Find Eligible Government Schemes"
+msgstr ""
+
+#: templates/index.html:15 templates/user_form.html:15
+msgid ""
+"Fill in your details below to discover government schemes you may be "
+"eligible for."
+msgstr ""
+
+#: templates/index.html:22 templates/user_form.html:23
+msgid "Full Name"
+msgstr ""
+
+#: templates/index.html:25 templates/user_form.html:26
+msgid "Please enter your full name"
+msgstr ""
+
+#: templates/admin/dashboard.html:78 templates/index.html:30
+#: templates/results.html:32 templates/results.html:107
+#: templates/user_form.html:31
+msgid "State"
+msgstr ""
+
+#: templates/index.html:32 templates/user_form.html:33
+msgid "Select your state"
+msgstr ""
+
+#: templates/index.html:33 templates/user_form.html:34
+msgid "Andhra Pradesh"
+msgstr ""
+
+#: templates/index.html:34 templates/user_form.html:35
+msgid "Arunachal Pradesh"
+msgstr ""
+
+#: templates/index.html:35 templates/user_form.html:36
+msgid "Assam"
+msgstr ""
+
+#: templates/index.html:36 templates/user_form.html:37
+msgid "Bihar"
+msgstr ""
+
+#: templates/index.html:37 templates/user_form.html:38
+msgid "Chhattisgarh"
+msgstr ""
+
+#: templates/index.html:38 templates/user_form.html:39
+msgid "Goa"
+msgstr ""
+
+#: templates/index.html:39 templates/user_form.html:40
+msgid "Gujarat"
+msgstr ""
+
+#: templates/index.html:40 templates/user_form.html:41
+msgid "Haryana"
+msgstr ""
+
+#: templates/index.html:41 templates/user_form.html:42
+msgid "Himachal Pradesh"
+msgstr ""
+
+#: templates/index.html:42 templates/user_form.html:43
+msgid "Jharkhand"
+msgstr ""
+
+#: templates/index.html:43 templates/user_form.html:44
+msgid "Karnataka"
+msgstr ""
+
+#: templates/index.html:44 templates/user_form.html:45
+msgid "Kerala"
+msgstr ""
+
+#: templates/index.html:45 templates/user_form.html:46
+msgid "Madhya Pradesh"
+msgstr ""
+
+#: templates/index.html:46 templates/user_form.html:47
+msgid "Maharashtra"
+msgstr ""
+
+#: templates/index.html:47 templates/user_form.html:48
+msgid "Manipur"
+msgstr ""
+
+#: templates/index.html:48 templates/user_form.html:49
+msgid "Meghalaya"
+msgstr ""
+
+#: templates/index.html:49 templates/user_form.html:50
+msgid "Mizoram"
+msgstr ""
+
+#: templates/index.html:50 templates/user_form.html:51
+msgid "Nagaland"
+msgstr ""
+
+#: templates/index.html:51 templates/user_form.html:52
+msgid "Odisha"
+msgstr ""
+
+#: templates/index.html:52 templates/user_form.html:53
+msgid "Punjab"
+msgstr ""
+
+#: templates/index.html:53 templates/user_form.html:54
+msgid "Rajasthan"
+msgstr ""
+
+#: templates/index.html:54 templates/user_form.html:55
+msgid "Sikkim"
+msgstr ""
+
+#: templates/index.html:55 templates/user_form.html:56
+msgid "Tamil Nadu"
+msgstr ""
+
+#: templates/index.html:56 templates/user_form.html:57
+msgid "Telangana"
+msgstr ""
+
+#: templates/index.html:57 templates/user_form.html:58
+msgid "Tripura"
+msgstr ""
+
+#: templates/index.html:58 templates/user_form.html:59
+msgid "Uttar Pradesh"
+msgstr ""
+
+#: templates/index.html:59 templates/user_form.html:60
+msgid "Uttarakhand"
+msgstr ""
+
+#: templates/index.html:60 templates/user_form.html:61
+msgid "West Bengal"
+msgstr ""
+
+#: templates/index.html:61 templates/user_form.html:62
+msgid "Andaman and Nicobar Islands"
+msgstr ""
+
+#: templates/index.html:62 templates/user_form.html:63
+msgid "Chandigarh"
+msgstr ""
+
+#: templates/index.html:63 templates/user_form.html:64
+msgid "Dadra and Nagar Haveli and Daman and Diu"
+msgstr ""
+
+#: templates/index.html:64 templates/user_form.html:65
+msgid "Delhi"
+msgstr ""
+
+#: templates/index.html:65 templates/user_form.html:66
+msgid "Jammu and Kashmir"
+msgstr ""
+
+#: templates/index.html:66 templates/user_form.html:67
+msgid "Ladakh"
+msgstr ""
+
+#: templates/index.html:67 templates/user_form.html:68
+msgid "Lakshadweep"
+msgstr ""
+
+#: templates/index.html:68 templates/user_form.html:69
+msgid "Puducherry"
+msgstr ""
+
+#: templates/index.html:71 templates/user_form.html:72
+msgid "Please select your state"
+msgstr ""
+
+#: templates/index.html:76 templates/results.html:52
+#: templates/user_form.html:77
+msgid "Date of Birth"
+msgstr ""
+
+#: templates/index.html:79 templates/user_form.html:80
+msgid "Please enter your date of birth"
+msgstr ""
+
+#: templates/index.html:84 templates/results.html:36
+#: templates/user_form.html:85
+msgid "Age"
+msgstr ""
+
+#: templates/index.html:87 templates/user_form.html:88
+msgid "Please enter a valid age"
+msgstr ""
+
+#: templates/index.html:92 templates/user_form.html:93
+msgid "Annual Income (₹)"
+msgstr ""
+
+#: templates/index.html:95 templates/user_form.html:96
+msgid "Please enter your annual income"
+msgstr ""
+
+#: templates/index.html:100 templates/results.html:48
+#: templates/results.html:111 templates/user_form.html:101
+msgid "Marital Status"
+msgstr ""
+
+#: templates/index.html:102 templates/user_form.html:103
+msgid "Select marital status"
+msgstr ""
+
+#: templates/index.html:103 templates/user_form.html:104
+msgid "Single"
+msgstr ""
+
+#: templates/index.html:104 templates/user_form.html:105
+msgid "Married"
+msgstr ""
+
+#: templates/index.html:105 templates/user_form.html:106
+msgid "Divorced"
+msgstr ""
+
+#: templates/index.html:106 templates/user_form.html:107
+msgid "Widowed"
+msgstr ""
+
+#: templates/index.html:109 templates/user_form.html:110
+msgid "Please select your marital status"
+msgstr ""
+
+#: templates/index.html:114 templates/user_form.html:115
+msgid "Mobile Number"
+msgstr ""
+
+#: templates/index.html:119 templates/user_form.html:120
+msgid "10-digit mobile number without country code"
+msgstr ""
+
+#: templates/index.html:121 templates/user_form.html:122
+msgid "Please enter a valid 10-digit mobile number"
+msgstr ""
+
+#: templates/index.html:126 templates/user_form.html:127
+msgid "Email Address"
+msgstr ""
+
+#: templates/index.html:129 templates/user_form.html:130
+msgid "Please enter a valid email address"
+msgstr ""
+
+#: templates/index.html:137 templates/user_form.html:138
+msgid "I consent to provide my information to find eligible government schemes."
+msgstr ""
+
+#: templates/index.html:140 templates/user_form.html:141
+msgid "You must agree before submitting."
+msgstr ""
+
+#: templates/index.html:149 templates/user_form.html:150
+msgid ""
+"Subscribe to email notifications about new government schemes I may be "
+"eligible for."
+msgstr ""
+
+#: templates/index.html:156 templates/user_form.html:160
+msgid "Find Eligible Schemes"
+msgstr ""
+
+#: templates/index.html:170
+msgid "Data Privacy"
+msgstr ""
+
+#: templates/index.html:171
+msgid ""
+"Your personal information is only used to match you with eligible schemes"
+" and is not stored or shared with third parties."
+msgstr ""
+
+#: templates/index.html:179
+msgid "Why Use This Tool?"
+msgstr ""
+
+#: templates/index.html:180
+msgid ""
+"Get instant access to government schemes that you qualify for based on "
+"your personal situation."
+msgstr ""
+
+#: templates/index.html:188
+msgid "Multi-Lingual Support"
+msgstr ""
+
+#: templates/index.html:189
+msgid ""
+"Available in multiple Indian languages to help citizens across the "
+"country access information easily."
+msgstr ""
+
+#: templates/results.html:3
+msgid "Eligible Schemes"
+msgstr ""
+
+#: templates/results.html:10
+msgid "Your Eligible Government Schemes"
+msgstr ""
+
+#: templates/results.html:15
+msgid ""
+"Based on your profile, we have found the following schemes you may be "
+"eligible for."
+msgstr ""
+
+#: templates/results.html:21
+msgid "Your Profile Summary"
+msgstr ""
+
+#: templates/admin/dashboard.html:73 templates/results.html:28
+msgid "Name"
+msgstr ""
+
+#: templates/results.html:44
+msgid "Annual Income"
+msgstr ""
+
+#: templates/results.html:62
+msgid ""
+"You have subscribed to email notifications. We will notify you when new "
+"schemes matching your profile are added."
+msgstr ""
+
+#: templates/results.html:67
+msgid ""
+"To receive notifications about new schemes that match your profile, go "
+"back and check the subscription option."
+msgstr ""
+
+#: templates/results.html:77 templates/results.html:79
+msgid "We found"
+msgstr ""
+
+#: templates/results.html:77 templates/results.html:79
+msgid "scheme(s) you may be eligible for"
+msgstr ""
+
+#: templates/admin/add_scheme.html:81 templates/admin/edit_scheme.html:81
+#: templates/results.html:96 templates/scheme_details.html:52
+msgid "Eligibility Criteria"
+msgstr ""
+
+#: templates/admin/dashboard.html:76 templates/results.html:99
+#: templates/scheme_details.html:65
+msgid "Age Range"
+msgstr ""
+
+#: templates/results.html:100 templates/scheme_details.html:66
+msgid "years"
+msgstr ""
+
+#: templates/results.html:103 templates/scheme_details.html:69
+msgid "Maximum Annual Income"
+msgstr ""
+
+#: templates/admin/dashboard.html:75 templates/results.html:116
+#: templates/scheme_details.html:30
+msgid "Department"
+msgstr ""
+
+#: templates/results.html:121
+msgid "View Details"
+msgstr ""
+
+#: templates/results.html:124 templates/scheme_details.html:187
+msgid "Official Website"
+msgstr ""
+
+#: templates/results.html:135
+msgid "No Matching Schemes Found"
+msgstr ""
+
+#: templates/results.html:136
+msgid ""
+"Based on the information you provided, we could not find any government "
+"schemes that match your profile."
+msgstr ""
+
+#: templates/results.html:137
+msgid ""
+"Try adjusting your criteria or check back later as new schemes are added "
+"regularly."
+msgstr ""
+
+#: templates/results.html:144
+msgid "Start New Search"
+msgstr ""
+
+#: templates/results.html:156 templates/scheme_details.html:217
+msgid "Disclaimer"
+msgstr ""
+
+#: templates/results.html:157
+msgid ""
+"This tool provides an indicative list of schemes you may be eligible for "
+"based on the information provided. Actual eligibility will be determined "
+"by the respective government departments upon application."
+msgstr ""
+
+#: templates/results.html:163
+msgid "Share These Results"
+msgstr ""
+
+#: templates/results.html:166
+msgid "Help others discover government schemes by sharing this tool"
+msgstr ""
+
+#: templates/results.html:169
+msgid "Share on Facebook"
+msgstr ""
+
+#: templates/results.html:172
+msgid "Share on Twitter"
+msgstr ""
+
+#: templates/results.html:175
+msgid "Share on WhatsApp"
+msgstr ""
+
+#: templates/scheme_details.html:12
+msgid "Go Back"
+msgstr ""
+
+#: templates/scheme_details.html:40
+msgid "Description"
+msgstr ""
+
+#: templates/scheme_details.html:59
+msgid "Review these eligibility criteria to see if you qualify for this scheme."
+msgstr ""
+
+#: templates/scheme_details.html:77
+msgid "State Eligibility"
+msgstr ""
+
+#: templates/scheme_details.html:81
+msgid "Marital Status Eligibility"
+msgstr ""
+
+#: templates/scheme_details.html:94 templates/scheme_details.html:126
+msgid "Benefits"
+msgstr ""
+
+#: templates/scheme_details.html:99
+msgid "Here are the key benefits you can receive from this scheme:"
+msgstr ""
+
+#: templates/scheme_details.html:131
+msgid ""
+"Information about specific benefits for this scheme has not been "
+"provided. Please visit the official website for detailed benefit "
+"information."
+msgstr ""
+
+#: templates/scheme_details.html:141 templates/scheme_details.html:173
+msgid "Required Documents"
+msgstr ""
+
+#: templates/scheme_details.html:146
+msgid "Make sure to have the following documents ready when applying:"
+msgstr ""
+
+#: templates/scheme_details.html:178
+msgid ""
+"Information about required documents for this scheme has not been "
+"provided. Please visit the official website for detailed document "
+"requirements."
+msgstr ""
+
+#: templates/scheme_details.html:190
+msgid ""
+"Visit the official website for complete information and application "
+"process"
+msgstr ""
+
+#: templates/scheme_details.html:192
+msgid "Go to Official Website"
+msgstr ""
+
+#: templates/scheme_details.html:205
+msgid "Print"
+msgstr ""
+
+#: templates/scheme_details.html:208
+msgid "Share"
+msgstr ""
+
+#: templates/scheme_details.html:218
+msgid ""
+"The information provided on this page is based on publicly available "
+"data. For the most accurate and up-to-date information, please visit the "
+"official website of the scheme or contact the respective government "
+"department."
+msgstr ""
+
+#: templates/scheme_details.html:244
+msgid "Check out this government scheme: "
+msgstr ""
+
+#: templates/scheme_details.html:264
+msgid "Link copied to clipboard!"
+msgstr ""
+
+#: templates/scheme_types.html:3 templates/scheme_types.html:10
+msgid "Select Scheme Type"
+msgstr ""
+
+#: templates/scheme_types.html:15
+msgid ""
+"Select a scheme type below to find government schemes you may be eligible"
+" for."
+msgstr ""
+
+#: templates/scheme_types.html:24
+msgid "General Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:25
+msgid "Government schemes available to eligible citizens across categories."
+msgstr ""
+
+#: templates/scheme_types.html:27 templates/scheme_types.html:41
+#: templates/scheme_types.html:55 templates/scheme_types.html:69
+#: templates/scheme_types.html:83 templates/scheme_types.html:97
+#: templates/scheme_types.html:111 templates/scheme_types.html:125
+#: templates/scheme_types.html:139
+msgid "Select"
+msgstr ""
+
+#: templates/scheme_types.html:38
+msgid "Female Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:39
+msgid "Government schemes specifically designed for women and girls."
+msgstr ""
+
+#: templates/scheme_types.html:52
+msgid "Agriculture Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:53
+msgid "Government schemes for farmers and agricultural activities."
+msgstr ""
+
+#: templates/scheme_types.html:66
+msgid "Education Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:67
+msgid "Government schemes for students, education and skill development."
+msgstr ""
+
+#: templates/scheme_types.html:80
+msgid "Healthcare Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:81
+msgid "Government schemes for healthcare, insurance and medical benefits."
+msgstr ""
+
+#: templates/scheme_types.html:94
+msgid "Employment Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:95
+msgid "Government schemes for employment, entrepreneurship and skill training."
+msgstr ""
+
+#: templates/scheme_types.html:108
+msgid "Housing Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:109
+msgid "Government schemes for housing, home loans and property assistance."
+msgstr ""
+
+#: templates/scheme_types.html:122
+msgid "Pension Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:123
+msgid "Government schemes for retirement, pension and social security."
+msgstr ""
+
+#: templates/scheme_types.html:136
+msgid "All Schemes"
+msgstr ""
+
+#: templates/scheme_types.html:137
+msgid "View all government schemes you may be eligible for across categories."
+msgstr ""
+
+#: templates/user_form.html:3
+msgid "Enter Your Details"
+msgstr ""
+
+#: templates/user_form.html:10
+msgid "Find Eligible"
+msgstr ""
+
+#: templates/user_form.html:10
+msgid "Schemes"
+msgstr ""
+
+#: templates/user_form.html:157
+msgid "Back to Scheme Types"
+msgstr ""
+
+#: templates/admin/add_scheme.html:3 templates/admin/dashboard.html:50
+msgid "Add New Scheme"
+msgstr ""
+
+#: templates/admin/add_scheme.html:10
+msgid "Add New Government Scheme"
+msgstr ""
+
+#: templates/admin/add_scheme.html:12 templates/admin/edit_scheme.html:12
+#: templates/admin/email_logs.html:14
+msgid "Back to Dashboard"
+msgstr ""
+
+#: templates/admin/add_scheme.html:22 templates/admin/edit_scheme.html:22
+msgid "Enter scheme name"
+msgstr ""
+
+#: templates/admin/add_scheme.html:46 templates/admin/edit_scheme.html:46
+msgid "Enter scheme description"
+msgstr ""
+
+#: templates/admin/add_scheme.html:58 templates/admin/edit_scheme.html:58
+msgid "Enter department name"
+msgstr ""
+
+#: templates/admin/add_scheme.html:70 templates/admin/edit_scheme.html:70
+msgid "Enter official website URL"
+msgstr ""
+
+#: templates/admin/add_scheme.html:145 templates/admin/edit_scheme.html:145
+msgid "Additional Details"
+msgstr ""
+
+#: templates/admin/add_scheme.html:153 templates/admin/add_scheme.html:173
+#: templates/admin/edit_scheme.html:153 templates/admin/edit_scheme.html:173
+msgid "Example: "
+msgstr ""
+
+#: templates/admin/add_scheme.html:154 templates/admin/edit_scheme.html:154
+msgid "₹5000 monthly financial assistance"
+msgstr ""
+
+#: templates/admin/add_scheme.html:155 templates/admin/edit_scheme.html:155
+msgid "Free skill development training"
+msgstr ""
+
+#: templates/admin/add_scheme.html:156 templates/admin/edit_scheme.html:156
+msgid "Health insurance coverage"
+msgstr ""
+
+#: templates/admin/add_scheme.html:158 templates/admin/edit_scheme.html:158
+msgid "Enter benefits, one per line"
+msgstr ""
+
+#: templates/admin/add_scheme.html:176 templates/admin/edit_scheme.html:176
+msgid "Domicile Certificate"
+msgstr ""
+
+#: templates/admin/add_scheme.html:179 templates/admin/edit_scheme.html:179
+msgid "Enter required documents, one per line"
+msgstr ""
+
+#: templates/admin/add_scheme.html:191 templates/admin/dashboard.html:115
+#: templates/admin/edit_scheme.html:191
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/dashboard.html:21
+msgid "Total Schemes"
+msgstr ""
+
+#: templates/admin/dashboard.html:30
+msgid "Active Subscriptions"
+msgstr ""
+
+#: templates/admin/dashboard.html:39 templates/admin/email_logs.html:3
+msgid "Email Logs"
+msgstr ""
+
+#: templates/admin/dashboard.html:41
+msgid "View Logs"
+msgstr ""
+
+#: templates/admin/dashboard.html:52
+msgid "Add Scheme"
+msgstr ""
+
+#: templates/admin/dashboard.html:65
+msgid "Manage Schemes"
+msgstr ""
+
+#: templates/admin/dashboard.html:72
+msgid "ID"
+msgstr ""
+
+#: templates/admin/dashboard.html:74 templates/admin/email_logs.html:27
+msgid "Type"
+msgstr ""
+
+#: templates/admin/dashboard.html:77
+msgid "Max Income"
+msgstr ""
+
+#: templates/admin/dashboard.html:79 templates/admin/email_logs.html:28
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/dashboard.html:107
+msgid "Confirm Delete"
+msgstr ""
+
+#: templates/admin/dashboard.html:111
+msgid "Are you sure you want to delete the scheme"
+msgstr ""
+
+#: templates/admin/dashboard.html:112
+msgid "This action cannot be undone."
+msgstr ""
+
+#: templates/admin/dashboard.html:117
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/dashboard.html:132
+msgid ""
+"No schemes have been added yet. Use the \"Add Scheme\" button to add a "
+"new government scheme."
+msgstr ""
+
+#: templates/admin/edit_scheme.html:3
+msgid "Edit Scheme"
+msgstr ""
+
+#: templates/admin/edit_scheme.html:10
+msgid "Edit Government Scheme"
+msgstr ""
+
+#: templates/admin/email_logs.html:12
+msgid "Email Notification Logs"
+msgstr ""
+
+#: templates/admin/email_logs.html:24
+msgid "Timestamp"
+msgstr ""
+
+#: templates/admin/email_logs.html:25 templates/admin/email_logs.html:70
+msgid "To"
+msgstr ""
+
+#: templates/admin/email_logs.html:26
+msgid "Subject"
+msgstr ""
+
+#: templates/admin/email_logs.html:40
+msgid "Subscription"
+msgstr ""
+
+#: templates/admin/email_logs.html:42
+msgid "Notification"
+msgstr ""
+
+#: templates/admin/email_logs.html:50
+msgid "View"
+msgstr ""
+
+#: templates/admin/email_logs.html:66
+msgid "Email Details"
+msgstr ""
+
+#: templates/admin/email_logs.html:69
+msgid "From"
+msgstr ""
+
+#: templates/admin/email_logs.html:71
+msgid "Time"
+msgstr ""
+
+#: templates/admin/email_logs.html:72
+msgid "Content Type"
+msgstr ""
+
+#: templates/admin/email_logs.html:78
+msgid "Email Content"
+msgstr ""
+
+#: templates/admin/email_logs.html:86
+msgid "Close"
+msgstr ""
+
+#: templates/admin/email_logs.html:98
+msgid ""
+"No email logs found. Emails will appear here when they are sent or when "
+"subscribers are notified about new schemes."
+msgstr ""
+
+#: templates/admin/login.html:3 templates/admin/login.html:10
+msgid "Admin Login"
+msgstr ""
+
+#: templates/admin/login.html:22
+msgid "Enter administrator username"
+msgstr ""
+
+#: templates/admin/login.html:34
+msgid "Enter administrator password"
+msgstr ""
+
+#: templates/admin/login.html:51
+msgid "Back to Home"
+msgstr ""
+
+#: templates/auth/email_sent.html:3 templates/auth/email_sent.html:11
+msgid "Email Sent"
+msgstr ""
+
+#: templates/auth/email_sent.html:18
+msgid "Check your inbox"
+msgstr ""
+
+#: templates/auth/email_sent.html:21
+msgid "We've sent an email to"
+msgstr ""
+
+#: templates/auth/email_sent.html:22
+msgid "Please check your inbox and follow the instructions in the email."
+msgstr ""
+
+#: templates/auth/email_sent.html:27 templates/auth/verify_email.html:27
+msgid ""
+"If you don't see the email in your inbox, please check your spam or junk "
+"folder."
+msgstr ""
+
+#: templates/auth/email_sent.html:32
+msgid "Return to Home"
+msgstr ""
+
+#: templates/auth/forgot_password.html:11
+msgid "Forgot Your Password?"
+msgstr ""
+
+#: templates/auth/forgot_password.html:16
+msgid "Enter your email address to receive a password reset link"
+msgstr ""
+
+#: templates/auth/forgot_password.html:24
+#: templates/auth/forgot_password.html:57
+msgid "Enter your registered email address"
+msgstr ""
+
+#: templates/auth/forgot_password.html:41 templates/auth/reset_password.html:53
+msgid "Back to Login"
+msgstr ""
+
+#: templates/auth/forgot_password.html:55
+msgid "Password Reset Process"
+msgstr ""
+
+#: templates/auth/forgot_password.html:58
+msgid "Check your inbox for the password reset link"
+msgstr ""
+
+#: templates/auth/forgot_password.html:59
+msgid "Click on the link and create a new password"
+msgstr ""
+
+#: templates/auth/login.html:11
+msgid "Login to Your Account"
+msgstr ""
+
+#: templates/auth/login.html:23 templates/auth/register.html:38
+msgid "Enter your email address"
+msgstr ""
+
+#: templates/auth/login.html:35
+msgid "Enter your password"
+msgstr ""
+
+#: templates/auth/login.html:54
+msgid "Forgot Password?"
+msgstr ""
+
+#: templates/auth/login.html:65
+msgid "Don't have an account?"
+msgstr ""
+
+#: templates/auth/login.html:65
+msgid "Register here"
+msgstr ""
+
+#: templates/auth/login.html:78
+msgid "Authentication Process"
+msgstr ""
+
+#: templates/auth/login.html:79
+msgid "Our secure authentication system requires:"
+msgstr ""
+
+#: templates/auth/login.html:81
+msgid "Email verification via confirmation link"
+msgstr ""
+
+#: templates/auth/login.html:82
+msgid "Mobile verification via OTP"
+msgstr ""
+
+#: templates/auth/login.html:83
+msgid "Aadhar verification for identity proof"
+msgstr ""
+
+#: templates/auth/profile.html:17
+msgid "Member since"
+msgstr ""
+
+#: templates/auth/profile.html:29
+msgid "Verification Status"
+msgstr ""
+
+#: templates/auth/profile.html:34 templates/auth/verify_aadhar.html:81
+#: templates/auth/verify_email.html:59 templates/auth/verify_mobile.html:94
+msgid "Email"
+msgstr ""
+
+#: templates/auth/profile.html:38 templates/auth/profile.html:46
+#: templates/auth/profile.html:54
+msgid "Verify"
+msgstr ""
+
+#: templates/auth/profile.html:42 templates/auth/verify_aadhar.html:88
+#: templates/auth/verify_email.html:66 templates/auth/verify_mobile.html:101
+msgid "Mobile"
+msgstr ""
+
+#: templates/auth/profile.html:50 templates/auth/verify_aadhar.html:95
+#: templates/auth/verify_email.html:73 templates/auth/verify_mobile.html:108
+msgid "Aadhar"
+msgstr ""
+
+#: templates/auth/profile.html:65
+msgid "Edit Profile"
+msgstr ""
+
+#: templates/auth/profile.html:71
+msgid "Profile Details"
+msgstr ""
+
+#: templates/auth/profile.html:76
+msgid "Security"
+msgstr ""
+
+#: templates/auth/profile.html:138 templates/auth/profile.html:156
+msgid "Not verified"
+msgstr ""
+
+#: templates/auth/profile.html:139 templates/auth/profile.html:157
+msgid "Verify now"
+msgstr ""
+
+#: templates/auth/profile.html:201
+msgid "Updating email or mobile will require re-verification."
+msgstr ""
+
+#: templates/auth/profile.html:217
+msgid "Change Password"
+msgstr ""
+
+#: templates/auth/profile.html:268
+msgid "Account Security"
+msgstr ""
+
+#: templates/auth/profile.html:271
+msgid "Last login:"
+msgstr ""
+
+#: templates/auth/profile.html:271
+msgid "Never"
+msgstr ""
+
+#: templates/auth/profile.html:273
+msgid "Security Recommendations:"
+msgstr ""
+
+#: templates/auth/profile.html:277
+msgid "Verify your email address"
+msgstr ""
+
+#: templates/auth/profile.html:281 templates/auth/verify_mobile.html:19
+msgid "Verify your mobile number"
+msgstr ""
+
+#: templates/auth/profile.html:285
+msgid "Verify your Aadhar details"
+msgstr ""
+
+#: templates/auth/register.html:11
+msgid "Create Your Account"
+msgstr ""
+
+#: templates/auth/register.html:16
+msgid "Register to find eligible government schemes tailored to your profile"
+msgstr ""
+
+#: templates/auth/register.html:25
+msgid "Choose a username"
+msgstr ""
+
+#: templates/auth/register.html:33
+msgid "Username can contain letters, numbers, dots and underscores"
+msgstr ""
+
+#: templates/auth/register.html:46
+msgid "We'll send a verification link to this email"
+msgstr ""
+
+#: templates/auth/register.html:54
+msgid "Enter your 10-digit mobile number"
+msgstr ""
+
+#: templates/auth/register.html:63
+msgid "You'll receive an OTP on this number for verification"
+msgstr ""
+
+#: templates/auth/register.html:67
+msgid "Optional"
+msgstr ""
+
+#: templates/auth/register.html:70 templates/auth/verify_aadhar.html:40
+msgid "Enter your 12-digit Aadhar number"
+msgstr ""
+
+#: templates/auth/register.html:79
+msgid ""
+"Providing your Aadhar helps us find more relevant government schemes for "
+"you"
+msgstr ""
+
+#: templates/auth/register.html:85
+msgid "Create a strong password"
+msgstr ""
+
+#: templates/auth/register.html:93 templates/auth/reset_password.html:31
+msgid "Minimum 8 characters"
+msgstr ""
+
+#: templates/auth/register.html:98
+msgid "Confirm your password"
+msgstr ""
+
+#: templates/auth/register.html:128
+msgid ""
+"After registration, you can immediately access all features. Providing "
+"your Aadhar number is optional but helps us identify more relevant "
+"schemes for you."
+msgstr ""
+
+#: templates/auth/register.html:138
+msgid "Already have an account?"
+msgstr ""
+
+#: templates/auth/register.html:138
+msgid "Login here"
+msgstr ""
+
+#: templates/auth/reset_password.html:11
+msgid "Reset Your Password"
+msgstr ""
+
+#: templates/auth/reset_password.html:23
+msgid "Enter your new password"
+msgstr ""
+
+#: templates/auth/reset_password.html:36
+msgid "Confirm your new password"
+msgstr ""
+
+#: templates/auth/verification_success.html:11
+msgid "Verification Complete!"
+msgstr ""
+
+#: templates/auth/verification_success.html:23
+msgid "Account Verification Complete"
+msgstr ""
+
+#: templates/auth/verification_success.html:26
+msgid ""
+"Congratulations! Your account has been verified. You now have complete "
+"access to all features of the Government Schemes Finder."
+msgstr ""
+
+#: templates/auth/verification_success.html:37
+msgid "Email Verified"
+msgstr ""
+
+#: templates/auth/verification_success.html:48
+msgid "Mobile Verified"
+msgstr ""
+
+#: templates/auth/verification_success.html:60
+msgid "Aadhar Added"
+msgstr ""
+
+#: templates/auth/verification_success.html:65
+msgid "Aadhar saved"
+msgstr ""
+
+#: templates/auth/verification_success.html:72
+msgid "Aadhar (Optional)"
+msgstr ""
+
+#: templates/auth/verification_success.html:73
+msgid "Not added yet"
+msgstr ""
+
+#: templates/auth/verification_success.html:75
+msgid "Add Aadhar"
+msgstr ""
+
+#: templates/auth/verification_success.html:91
+msgid ""
+"Adding your Aadhar is optional but helps us tailor government schemes "
+"specifically for you."
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:3
+msgid "Add Aadhar Number"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:16
+msgid "Please provide your Aadhar number (optional)"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:21
+msgid "Verification Pending"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:23
+msgid "Please wait while we process your verification or try again later."
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:28
+msgid "Try Again"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:31
+msgid "Go to Home"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:48
+msgid "Enter your 12-digit Aadhar number without spaces"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:57
+msgid "Optional Information"
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:58
+msgid ""
+"Providing your Aadhar number is optional but helps us tailor government "
+"schemes specifically for you."
+msgstr ""
+
+#: templates/auth/verify_aadhar.html:102 templates/auth/verify_email.html:80
+#: templates/auth/verify_mobile.html:115
+msgid "Complete"
+msgstr ""
+
+#: templates/auth/verify_email.html:3
+msgid "Verify Email"
+msgstr ""
+
+#: templates/auth/verify_email.html:18
+msgid "Please verify your email address"
+msgstr ""
+
+#: templates/auth/verify_email.html:21
+msgid "We've sent a verification link to"
+msgstr ""
+
+#: templates/auth/verify_email.html:22
+msgid ""
+"Please check your inbox and click on the verification link to activate "
+"your account."
+msgstr ""
+
+#: templates/auth/verify_email.html:31
+msgid "Didn't receive the email?"
+msgstr ""
+
+#: templates/auth/verify_email.html:41
+msgid "Need to change your email address?"
+msgstr ""
+
+#: templates/auth/verify_email.html:43 templates/auth/verify_mobile.html:78
+msgid "Update Profile"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:3
+msgid "Verify Mobile"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:11
+msgid "Verify Your Mobile Number"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:22
+msgid "We need to verify your mobile number"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:23
+msgid "Click the button below to receive an OTP on your mobile."
+msgstr ""
+
+#: templates/auth/verify_mobile.html:29
+msgid "Send OTP"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:35
+msgid "Standard SMS charges may apply."
+msgstr ""
+
+#: templates/auth/verify_mobile.html:38
+msgid "Enter the OTP"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:41
+msgid "Please enter the 6-digit OTP sent to"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:68
+msgid "Didn't receive the OTP?"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:70
+msgid "Request New OTP"
+msgstr ""
+
+#: templates/auth/verify_mobile.html:76
+msgid "Need to change your mobile number?"
+msgstr ""
+
