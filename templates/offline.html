@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Offline - Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-body text-center p-5">
+                    <div class="mb-4">
+                        <i class="fas fa-wifi text-muted" style="font-size: 5rem;"></i>
+                        <i class="fas fa-slash text-danger" style="font-size: 2rem; position: relative; left: -2.5rem; top: -2rem;"></i>
+                    </div>
+                    
+                    <h1 class="mb-4">{{ _('You are offline') }}</h1>
+                    <p class="lead mb-4">{{ _('It looks like you\'re not connected to the internet right now. Some features may not be available while offline.') }}</p>
+                    
+                    <div class="mb-4">
+                        <h5>{{ _('You can still:') }}</h5>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check-circle text-success me-2"></i> {{ _('View previously visited pages') }}</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> {{ _('See scheme details you\'ve accessed before') }}</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="/" class="btn btn-primary btn-lg">
+                        <i class="fas fa-home me-2"></i> {{ _('Go to Home') }}
+                    </a>
+                </div>
+            </div>
+            
+            <div class="alert alert-info mt-4">
+                <i class="fas fa-info-circle me-2"></i>
+                {{ _('Your data will be automatically synchronized when you\'re back online.') }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,221 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}{{ _('Edit Scheme') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">{{ _('Edit Government Scheme') }}</h3>
+                <a href="{{ url_for('admin.dashboard') }}" class="btn btn-light btn-sm">
+                    <i class="fas fa-arrow-left me-1"></i>{{ _('Back to Dashboard') }}
+                </a>
+            </div>
+            <div class="card-body p-4">
+                <form method="post" class="needs-validation" novalidate>
+                    {{ form.hidden_tag() }}
+                    
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="name" class="form-label">{{ form.name.label }} <span class="text-danger">*</span></label>
+                            {{ form.name(class="form-control", placeholder=_("Enter scheme name")) }}
+                            {% if form.name.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.name.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="scheme_type" class="form-label">{{ form.scheme_type.label }} <span class="text-danger">*</span></label>
+                            {{ form.scheme_type(class="form-select") }}
+                            {% if form.scheme_type.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.scheme_type.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-12">
+                            <label for="description" class="form-label">{{ form.description.label }} <span class="text-danger">*</span></label>
+                            {{ form.description(class="form-control", rows=4, placeholder=_("Enter scheme description")) }}
+                            {% if form.description.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.description.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="department" class="form-label">{{ form.department.label }} <span class="text-danger">*</span></label>
+                            {{ form.department(class="form-control", placeholder=_("Enter department name")) }}
+                            {% if form.department.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.department.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="website" class="form-label">{{ form.website.label }} <span class="text-danger">*</span></label>
+                            {{ form.website(class="form-control", placeholder=_("Enter official website URL")) }}
+                            {% if form.website.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.website.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-12">
+                            <h5 class="border-bottom pb-2 mt-3">{{ _('Eligibility Criteria') }}</h5>
+                        </div>
+                        
+                        <div class="col-md-3">
+                            <label for="eligibility_age_min" class="form-label">{{ form.eligibility_age_min.label }} <span class="text-danger">*</span></label>
+                            {{ form.eligibility_age_min(class="form-control", placeholder="0") }}
+                            {% if form.eligibility_age_min.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.eligibility_age_min.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-3">
+                            <label for="eligibility_age_max" class="form-label">{{ form.eligibility_age_max.label }} <span class="text-danger">*</span></label>
+                            {{ form.eligibility_age_max(class="form-control", placeholder="100") }}
+                            {% if form.eligibility_age_max.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.eligibility_age_max.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="eligibility_income_max" class="form-label">{{ form.eligibility_income_max.label }} <span class="text-danger">*</span></label>
+                            {{ form.eligibility_income_max(class="form-control", placeholder="500000") }}
+                            {% if form.eligibility_income_max.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.eligibility_income_max.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="eligibility_state" class="form-label">{{ form.eligibility_state.label }} <span class="text-danger">*</span></label>
+                            {{ form.eligibility_state(class="form-select") }}
+                            {% if form.eligibility_state.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.eligibility_state.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="eligibility_marital_status" class="form-label">{{ form.eligibility_marital_status.label }} <span class="text-danger">*</span></label>
+                            {{ form.eligibility_marital_status(class="form-select") }}
+                            {% if form.eligibility_marital_status.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.eligibility_marital_status.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-12">
+                            <h5 class="border-bottom pb-2 mt-3">{{ _('Additional Details') }}</h5>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="benefits" class="form-label">{{ form.benefits.label }}</label>
+                            <small class="text-muted d-block mb-2">{{ form.benefits.description }}</small>
+                            <div class="alert alert-info mb-2">
+                                <i class="fas fa-info-circle me-2"></i>
+                                {{ _('Example: ') }}
+                                <br>{{ _('₹5000 monthly financial assistance') }}
+                                <br>{{ _('Free skill development training') }}
+                                <br>{{ _('Health insurance coverage') }}
+                            </div>
+                            {{ form.benefits(class="form-control", rows=5, placeholder=_("Enter benefits, one per line")) }}
+                            {% if form.benefits.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.benefits.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <label for="documents_required" class="form-label">{{ form.documents_required.label }}</label>
+                            <small class="text-muted d-block mb-2">{{ form.documents_required.description }}</small>
+                            <div class="alert alert-info mb-2">
+                                <i class="fas fa-info-circle me-2"></i>
+                                {{ _('Example: ') }}
+                                <br>{{ _('Aadhaar Card') }}
+                                <br>{{ _('Income Certificate') }}
+                                <br>{{ _('Domicile Certificate') }}
+                                <br>{{ _('Bank Account Details') }}
+                            </div>
+                            {{ form.documents_required(class="form-control", rows=5, placeholder=_("Enter required documents, one per line")) }}
+                            {% if form.documents_required.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.documents_required.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-12">
+                            <label for="steps_to_apply" class="form-label">{{ form.steps_to_apply.label }}</label>
+                            <small class="text-muted d-block mb-2">{{ _('Enter detailed steps to apply for this scheme, one step per line.') }}</small>
+                            <div class="alert alert-info mb-2">
+                                <i class="fas fa-info-circle me-2"></i>
+                                {{ _('Example: ') }}
+                                <br>{{ _('Apply online at the official website: www.example.gov.in') }}
+                                <br>{{ _('Submit the application form with all required documents at the nearest government office') }}
+                                <br>{{ _('Complete verification by visiting the designated center with original documents') }}
+                                <br>{{ _('Download the approval letter from the online portal') }}
+                            </div>
+                            {{ form.steps_to_apply(class="form-control", rows=5, placeholder=_("Enter steps to apply, one per line")) }}
+                            {% if form.steps_to_apply.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.steps_to_apply.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="col-12 text-center mt-4">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                <i class="fas fa-save me-2"></i>{{ form.submit.label }}
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

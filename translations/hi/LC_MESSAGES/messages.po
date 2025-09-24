@@ -1,0 +1,265 @@
+# Hindi translations for Indian Government Schemes Finder.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-05-07 19:40+0000\n"
+"PO-Revision-Date: 2025-05-07 19:40+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: hi\n"
+"Language-Team: hi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Base template translations
+msgid "Indian Government Schemes Finder"
+msgstr "भारतीय सरकारी योजना खोजक"
+
+msgid "Home"
+msgstr "होम"
+
+msgid "Office Locator"
+msgstr "कार्यालय लोकेटर"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Account"
+msgstr "खाता"
+
+msgid "Profile"
+msgstr "प्रोफाइल"
+
+msgid "Logout"
+msgstr "लॉगआउट"
+
+msgid "Login"
+msgstr "लॉगिन"
+
+msgid "Register"
+msgstr "पंजीकरण करें"
+
+msgid "Quick Links"
+msgstr "त्वरित लिंक"
+
+msgid "Admin Panel"
+msgstr "एडमिन पैनल"
+
+msgid "Privacy Policy"
+msgstr "गोपनीयता नीति"
+
+msgid "Terms of Service"
+msgstr "सेवा की शर्तें"
+
+msgid "Contact"
+msgstr "संपर्क करें"
+
+#: Index page translations
+msgid "Discover government schemes and welfare programs you may be eligible for based on your profile. Get detailed information on benefits, eligibility, and application process."
+msgstr "अपनी प्रोफाइल के आधार पर वे सरकारी योजनाएँ और कल्याण कार्यक्रम खोजें जिनके लिए आप पात्र हो सकते हैं। लाभों, पात्रता और आवेदन प्रक्रिया पर विस्तृत जानकारी प्राप्त करें।"
+
+msgid "Select the type of schemes you are interested in to get started."
+msgstr "शुरू करने के लिए उन योजनाओं के प्रकार का चयन करें जिनमें आप रुचि रखते हैं।"
+
+msgid "Find schemes related to"
+msgstr "से संबंधित योजनाएँ खोजें"
+
+msgid "Find Schemes"
+msgstr "योजनाएँ खोजें"
+
+msgid "Why Use This Service?"
+msgstr "इस सेवा का उपयोग क्यों करें?"
+
+msgid "Easy to Find"
+msgstr "खोजना आसान"
+
+msgid "Find all schemes you're eligible for in one place"
+msgstr "एक ही स्थान पर उन सभी योजनाओं को खोजें जिनके लिए आप पात्र हैं"
+
+msgid "Personalized Results"
+msgstr "व्यक्तिगत परिणाम"
+
+msgid "Results tailored to your specific circumstances"
+msgstr "आपकी विशिष्ट परिस्थितियों के अनुसार परिणाम"
+
+msgid "Stay Updated"
+msgstr "अपडेटेड रहें"
+
+msgid "Get notified about new schemes you may be eligible for"
+msgstr "उन नई योजनाओं के बारे में सूचित किया जाए जिनके लिए आप पात्र हो सकते हैं"
+
+msgid "Frequently Asked Questions"
+msgstr "अक्सर पूछे जाने वाले प्रश्न"
+
+msgid "How does this service work?"
+msgstr "यह सेवा कैसे काम करती है?"
+
+msgid "Our service helps you find government schemes and welfare programs that you may be eligible for based on your profile information. Simply select the type of schemes you are interested in, provide your details, and we will show you a list of schemes that match your eligibility criteria."
+msgstr "हमारी सेवा आपको आपकी प्रोफ़ाइल जानकारी के आधार पर उन सरकारी योजनाओं और कल्याण कार्यक्रमों को खोजने में मदद करती है जिनके लिए आप पात्र हो सकते हैं। बस उन योजनाओं के प्रकार का चयन करें जिनमें आप रुचि रखते हैं, अपना विवरण प्रदान करें, और हम आपको उन योजनाओं की सूची दिखाएंगे जो आपकी पात्रता मानदंडों से मेल खाती हैं।"
+
+msgid "Is my information secure?"
+msgstr "क्या मेरी जानकारी सुरक्षित है?"
+
+msgid "Yes, your information is secure. We do not share your personal information with third parties. Your data is only used to find schemes that match your eligibility criteria. If you opt in for email notifications, we will use your email address to send you updates about new schemes you may be eligible for."
+msgstr "हां, आपकी जानकारी सुरक्षित है। हम आपकी व्यक्तिगत जानकारी तीसरे पक्ष के साथ साझा नहीं करते हैं। आपका डेटा केवल उन योजनाओं को खोजने के लिए उपयोग किया जाता है जो आपकी पात्रता मानदंडों से मेल खाती हैं। यदि आप ईमेल सूचनाओं के लिए चुनते हैं, तो हम आपको उन नई योजनाओं के बारे में अपडेट भेजने के लिए आपके ईमेल पते का उपयोग करेंगे जिनके लिए आप पात्र हो सकते हैं।"
+
+#: Scheme types translations
+msgid "General Schemes"
+msgstr "सामान्य योजनाएँ"
+
+msgid "Female Welfare"
+msgstr "महिला कल्याण"
+
+msgid "Agriculture & Farming"
+msgstr "कृषि और खेती"
+
+msgid "Education & Scholarship"
+msgstr "शिक्षा और छात्रवृत्ति"
+
+msgid "Healthcare & Medical"
+msgstr "स्वास्थ्य देखभाल और चिकित्सा"
+
+msgid "Housing & Shelter"
+msgstr "आवास और आश्रय"
+
+msgid "Business & Startups"
+msgstr "व्यापार और स्टार्टअप"
+
+msgid "Employment & Skill"
+msgstr "रोजगार और कौशल"
+
+msgid "Pension & Retirement"
+msgstr "पेंशन और सेवानिवृत्ति"
+
+msgid "Disability Welfare"
+msgstr "विकलांगता कल्याण"
+
+#: User form translations
+msgid "Your Details"
+msgstr "आपका विवरण"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Email"
+msgstr "ईमेल"
+
+msgid "Mobile"
+msgstr "मोबाइल"
+
+msgid "Date of Birth"
+msgstr "जन्म तिथि"
+
+msgid "Age"
+msgstr "उम्र"
+
+msgid "Monthly Income (₹)"
+msgstr "मासिक आय (₹)"
+
+msgid "State"
+msgstr "राज्य"
+
+msgid "Marital Status"
+msgstr "वैवाहिक स्थिति"
+
+msgid "Education Level"
+msgstr "शिक्षा का स्तर"
+
+msgid "Caste Category"
+msgstr "जाति श्रेणी"
+
+msgid "Subscribe for updates on new schemes"
+msgstr "नई योजनाओं पर अपडेट के लिए सदस्यता लें"
+
+msgid "Find eligible schemes"
+msgstr "पात्र योजनाएँ खोजें"
+
+#: Office Locator translations
+msgid "Government Office Locator"
+msgstr "सरकारी कार्यालय लोकेटर"
+
+msgid "Find Offices"
+msgstr "कार्यालय खोजें"
+
+msgid "Location"
+msgstr "स्थान"
+
+msgid "All Locations"
+msgstr "सभी स्थान"
+
+msgid "Chennai"
+msgstr "चेन्नई"
+
+msgid "Thiruporur"
+msgstr "तिरुपोरुर"
+
+msgid "Padur"
+msgstr "पदुर"
+
+msgid "Office Type"
+msgstr "कार्यालय प्रकार"
+
+msgid "All Types"
+msgstr "सभी प्रकार"
+
+msgid "District Collector Office"
+msgstr "जिला कलेक्टर कार्यालय"
+
+msgid "Tehsil/Taluka Office"
+msgstr "तहसील/तालुका कार्यालय"
+
+msgid "Municipal Office"
+msgstr "नगरपालिका कार्यालय"
+
+msgid "Panchayat Office"
+msgstr "पंचायत कार्यालय"
+
+msgid "Agriculture Department"
+msgstr "कृषि विभाग"
+
+msgid "Education Department"
+msgstr "शिक्षा विभाग"
+
+msgid "Government School"
+msgstr "सरकारी स्कूल"
+
+msgid "Health Department"
+msgstr "स्वास्थ्य विभाग"
+
+msgid "Government Hospital"
+msgstr "सरकारी अस्पताल"
+
+msgid "Social Welfare Department"
+msgstr "समाज कल्याण विभाग"
+
+msgid "Use my current location"
+msgstr "मेरा वर्तमान स्थान उपयोग करें"
+
+msgid "Office Locations"
+msgstr "कार्यालय स्थान"
+
+msgid "Found Offices"
+msgstr "मिले कार्यालय"
+
+msgid "Office Name"
+msgstr "कार्यालय का नाम"
+
+msgid "Address"
+msgstr "पता"
+
+msgid "Contact"
+msgstr "संपर्क"
+
+msgid "Opening Hours"
+msgstr "खुलने का समय"
+
+msgid "Actions"
+msgstr "कार्रवाई"
+
+msgid "No government offices found with the selected criteria."
+msgstr "चयनित मापदंडों के साथ कोई सरकारी कार्यालय नहीं मिला।"

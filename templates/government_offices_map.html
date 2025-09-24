@@ -1,0 +1,715 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Find Nearby Government Offices') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0"><i class="fas fa-map-marker-alt me-2"></i>{{ _('Find Nearby Government Offices') }}</h3>
+            </div>
+            <div class="card-body">
+                <div class="row mb-4">
+                    <div class="col-md-8 offset-md-2">
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle me-2"></i>
+                            {{ _('Use this map to find nearby government offices where you can apply for various schemes. You can search by address or use your current location.') }}
+                        </div>
+                        
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                <div class="form-group mb-3">
+                                    <label for="addressInput" class="form-label">{{ _('Enter Your Address or City') }}</label>
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" id="addressInput" placeholder="{{ _('Enter address, locality, or city') }}">
+                                        <button class="btn btn-primary" type="button" id="searchButton">
+                                            <i class="fas fa-search me-1"></i> {{ _('Search') }}
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group mb-3">
+                                    <label for="officeTypeSelect" class="form-label">{{ _('Office Type') }}</label>
+                                    <select class="form-select" id="officeTypeSelect">
+                                        <option value="all">{{ _('All Government Offices') }}</option>
+                                        <option value="agriculture">{{ _('Agriculture Department') }}</option>
+                                        <option value="health">{{ _('Health Department') }}</option>
+                                        <option value="education">{{ _('Education Department') }}</option>
+                                        <option value="welfare">{{ _('Social Welfare Department') }}</option>
+                                        <option value="employment">{{ _('Employment Department') }}</option>
+                                        <option value="housing">{{ _('Housing Department') }}</option>
+                                        <option value="ration">{{ _('Ration Shops (PDS)') }}</option>
+                                        <option value="registration">{{ _('Registration Offices') }}</option>
+                                        <option value="revenue">{{ _('Revenue Offices') }}</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group mb-0">
+                                    <label for="radiusSelect" class="form-label">{{ _('Search Radius') }}</label>
+                                    <select class="form-select" id="radiusSelect">
+                                        <option value="5">5 {{ _('kilometers') }}</option>
+                                        <option value="10" selected>10 {{ _('kilometers') }}</option>
+                                        <option value="25">25 {{ _('kilometers') }}</option>
+                                        <option value="50">50 {{ _('kilometers') }}</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="d-grid gap-2 mt-3">
+                                    <button class="btn btn-success" type="button" id="useLocationButton">
+                                        <i class="fas fa-location-arrow me-1"></i> {{ _('Use My Current Location') }}
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Map Container -->
+                <div id="map-container" class="mb-4" style="height: 500px; width: 100%; border-radius: 8px; overflow: hidden;">
+                    <div id="map" style="height: 100%; width: 100%;"></div>
+                </div>
+                
+                <!-- Search Results -->
+                <div class="card mt-4">
+                    <div class="card-header bg-light">
+                        <h5 class="mb-0" id="resultsTitle">{{ _('Government Offices Search Results') }}</h5>
+                    </div>
+                    <div class="card-body">
+                        <div id="results-container">
+                            <p class="text-center text-muted" id="initialMessage">
+                                <i class="fas fa-search me-2"></i>
+                                {{ _('Search for government offices using the form above to see results here.') }}
+                            </p>
+                            <div id="officesList" class="list-group">
+                                <!-- Results will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Instructions Card -->
+    <div class="col-md-12 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0"><i class="fas fa-info-circle me-2"></i>{{ _('How to Apply for Schemes at Government Offices') }}</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>{{ _('Documents Required') }}</h5>
+                        <ul class="list-group list-group-flush mb-4">
+                            <li class="list-group-item">
+                                <i class="fas fa-id-card me-2 text-primary"></i> {{ _('Aadhaar Card') }}
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fas fa-file-alt me-2 text-primary"></i> {{ _('Income Certificate') }}
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fas fa-home me-2 text-primary"></i> {{ _('Residence Proof') }}
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fas fa-university me-2 text-primary"></i> {{ _('Bank Account Details') }}
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fas fa-passport me-2 text-primary"></i> {{ _('Passport Size Photos') }}
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>{{ _('Application Process') }}</h5>
+                        <ol class="list-group list-group-numbered mb-4">
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">{{ _('Visit the Appropriate Department') }}</div>
+                                    {{ _('Based on the scheme category, visit the respective department office') }}
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">{{ _('Collect Application Form') }}</div>
+                                    {{ _('Get the scheme-specific application form from the office') }}
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">{{ _('Submit Completed Form') }}</div>
+                                    {{ _('Fill the form with accurate details and attach required documents') }}
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">{{ _('Verification Process') }}</div>
+                                    {{ _('Your application will be verified by the department') }}
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">{{ _('Receive Benefits') }}</div>
+                                    {{ _('After approval, you will start receiving scheme benefits') }}
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block custom_js %}
+<script>
+    // Government offices data for different states
+    const governmentOffices = {
+        "Delhi": [
+            {name: "Ministry of Agriculture & Farmers Welfare", address: "Krishi Bhawan, New Delhi", type: "agriculture", lat: 28.612894, lng: 77.211753},
+            {name: "Ministry of Health and Family Welfare", address: "Nirman Bhawan, New Delhi", type: "health", lat: 28.620585, lng: 77.211007},
+            {name: "Ministry of Rural Development", address: "Krishi Bhawan, New Delhi", type: "welfare", lat: 28.612894, lng: 77.211753},
+            {name: "Ministry of Housing and Urban Affairs", address: "Nirman Bhawan, New Delhi", type: "housing", lat: 28.619722, lng: 77.211111},
+            {name: "Ministry of Education", address: "Shastri Bhawan, New Delhi", type: "education", lat: 28.62013, lng: 77.212203}
+        ],
+        "Maharashtra": [
+            {name: "Department of Agriculture", address: "Mantralaya, Mumbai", type: "agriculture", lat: 18.9282, lng: 72.8262},
+            {name: "Public Health Department", address: "Mantralaya, Mumbai", type: "health", lat: 18.9299, lng: 72.8265},
+            {name: "Housing Department", address: "Hutatma Rajguru Chowk, Mumbai", type: "housing", lat: 18.9426, lng: 72.8311},
+            {name: "Social Justice and Special Assistance Department", address: "Mantralaya, Mumbai", type: "welfare", lat: 18.9279, lng: 72.8274}
+        ],
+        "Tamil Nadu": [
+            // Chennai Government Offices
+            {name: "Department of Agriculture", address: "Fort St. George, Chennai", type: "agriculture", lat: 13.0810, lng: 80.2826},
+            {name: "Department of Health", address: "Fort St. George, Chennai", type: "health", lat: 13.0814, lng: 80.2839},
+            {name: "Department of School Education", address: "DPI Campus, Chennai", type: "education", lat: 13.0076, lng: 80.2409},
+            {name: "Housing and Urban Development Department", address: "Fort St. George, Chennai", type: "housing", lat: 13.0791, lng: 80.2852},
+            {name: "Department of Rural Development", address: "Ezhilagam, Chennai", type: "welfare", lat: 13.0690, lng: 80.2839},
+            {name: "Tamil Nadu Housing Board", address: "Nandanam, Chennai", type: "housing", lat: 13.0294, lng: 80.2392},
+            {name: "Employment and Training Department", address: "Guindy, Chennai", type: "employment", lat: 13.0067, lng: 80.2206},
+            {name: "Department of Social Welfare", address: "Teynampet, Chennai", type: "welfare", lat: 13.0410, lng: 80.2504},
+            {name: "Tamil Nadu Skill Development Corporation", address: "Guindy, Chennai", type: "employment", lat: 13.0102, lng: 80.2124},
+            {name: "Chennai Metropolitan Development Authority", address: "Egmore, Chennai", type: "housing", lat: 13.0732, lng: 80.2583},
+            {name: "Directorate of Medical and Rural Health Services", address: "Teynampet, Chennai", type: "health", lat: 13.0424, lng: 80.2537},
+            {name: "Tamil Nadu State Council for Higher Education", address: "Nungambakkam, Chennai", type: "education", lat: 13.0569, lng: 80.2425},
+            
+            // Thiruporur Government Offices and Services
+            {name: "Thiruporur Taluk Office", address: "Thiruporur Main Road, Thiruporur", type: "revenue", lat: 12.6825, lng: 80.1915},
+            {name: "Thiruporur Primary Health Center", address: "Thiruporur Main Road, Thiruporur", type: "health", lat: 12.6808, lng: 80.1910},
+            {name: "Thiruporur Block Development Office", address: "Thiruporur Main Road, Thiruporur", type: "welfare", lat: 12.6824, lng: 80.1918},
+            {name: "Thiruporur Sub-Registrar Office", address: "Thiruporur Main Road, Thiruporur", type: "registration", lat: 12.6831, lng: 80.1922},
+            {name: "Thiruporur Government Higher Secondary School", address: "School Road, Thiruporur", type: "education", lat: 12.6805, lng: 80.1930},
+            {name: "Thiruporur Agriculture Extension Center", address: "Thiruporur-Kelambakkam Road, Thiruporur", type: "agriculture", lat: 12.6784, lng: 80.1925},
+            {name: "Thiruporur Ration Shop (PDS)", address: "Market Street, Thiruporur", type: "ration", lat: 12.6810, lng: 80.1908},
+            {name: "Thiruporur Employment Exchange Office", address: "Thiruporur Main Road, Thiruporur", type: "employment", lat: 12.6818, lng: 80.1917},
+            {name: "Thiruporur Village Administrative Office", address: "Thiruporur Main Road, Thiruporur", type: "revenue", lat: 12.6839, lng: 80.1921},
+            
+            // Padur Government Offices and Services
+            {name: "Padur Village Administrative Office", address: "OMR, Padur", type: "revenue", lat: 12.8248, lng: 80.2285},
+            {name: "Padur Primary Health Center", address: "Padur Main Road, Padur", type: "health", lat: 12.8254, lng: 80.2273},
+            {name: "Padur Ration Shop (PDS)", address: "Padur Main Road, Padur", type: "ration", lat: 12.8260, lng: 80.2268},
+            {name: "Padur Government School", address: "School Street, Padur", type: "education", lat: 12.8240, lng: 80.2280},
+            {name: "Padur Agricultural Extension Centre", address: "Kelambakkam-Vandalur Road, Padur", type: "agriculture", lat: 12.8230, lng: 80.2290},
+            
+            // Additional Chennai Locations
+            {name: "Zone 13 Office - Corporation of Chennai", address: "Adyar, Chennai", type: "revenue", lat: 13.0067, lng: 80.2545},
+            {name: "Tamil Nadu Civil Supplies Corporation Office", address: "CMDA Tower, Egmore, Chennai", type: "ration", lat: 13.0743, lng: 80.2614},
+            {name: "Chennai Central Sub-Registrar Office", address: "Singarachari Street, Triplicane, Chennai", type: "registration", lat: 13.0565, lng: 80.2730},
+            {name: "Chennai South Sub-Registrar Office", address: "Thiruvanmiyur, Chennai", type: "registration", lat: 12.9862, lng: 80.2590},
+            {name: "Anna Nagar Taluk Office", address: "Anna Nagar, Chennai", type: "revenue", lat: 13.0878, lng: 80.2153},
+            {name: "Velachery Ration Shop (PDS)", address: "Velachery Main Road, Chennai", type: "ration", lat: 12.9803, lng: 80.2213},
+            {name: "Tambaram Taluk Office", address: "Tambaram, Chennai", type: "revenue", lat: 12.9229, lng: 80.1275},
+            {name: "Sholinganallur Sub-Registrar Office", address: "Sholinganallur, Chennai", type: "registration", lat: 12.9010, lng: 80.2279},
+            
+            // Other Tamil Nadu offices
+            {name: "Tamil Nadu Agricultural University", address: "Coimbatore, Tamil Nadu", type: "agriculture", lat: 11.0105, lng: 76.9334}
+        ],
+        "Karnataka": [
+            {name: "Department of Agriculture", address: "MS Building, Bangalore", type: "agriculture", lat: 12.9778, lng: 77.5951},
+            {name: "Department of Health and Family Welfare", address: "Arogya Soudha, Bangalore", type: "health", lat: 12.9986, lng: 77.5877},
+            {name: "Department of Primary and Secondary Education", address: "MS Building, Bangalore", type: "education", lat: 12.9778, lng: 77.5951}
+        ],
+        "Gujarat": [
+            {name: "Department of Agriculture, Farmers Welfare", address: "Block No. 5, Gandhinagar", type: "agriculture", lat: 23.2156, lng: 72.6369},
+            {name: "Health and Family Welfare Department", address: "Block No. 5, Gandhinagar", type: "health", lat: 23.2156, lng: 72.6369},
+            {name: "Education Department", address: "Block No. 5, Gandhinagar", type: "education", lat: 23.2156, lng: 72.6369}
+        ],
+        "All": [
+            // Delhi offices
+            {name: "Ministry of Agriculture & Farmers Welfare", address: "Krishi Bhawan, New Delhi", type: "agriculture", lat: 28.612894, lng: 77.211753},
+            {name: "Ministry of Health and Family Welfare", address: "Nirman Bhawan, New Delhi", type: "health", lat: 28.620585, lng: 77.211007},
+            {name: "Ministry of Rural Development", address: "Krishi Bhawan, New Delhi", type: "welfare", lat: 28.612894, lng: 77.211753},
+            {name: "Ministry of Housing and Urban Affairs", address: "Nirman Bhawan, New Delhi", type: "housing", lat: 28.619722, lng: 77.211111},
+            {name: "Ministry of Education", address: "Shastri Bhawan, New Delhi", type: "education", lat: 28.62013, lng: 77.212203},
+            
+            // Mumbai offices
+            {name: "Department of Agriculture", address: "Mantralaya, Mumbai", type: "agriculture", lat: 18.9282, lng: 72.8262},
+            {name: "Public Health Department", address: "Mantralaya, Mumbai", type: "health", lat: 18.9299, lng: 72.8265},
+            {name: "Housing Department", address: "Hutatma Rajguru Chowk, Mumbai", type: "housing", lat: 18.9426, lng: 72.8311},
+            
+            // Chennai offices - adding all Chennai offices to the All category
+            {name: "Department of Agriculture", address: "Fort St. George, Chennai", type: "agriculture", lat: 13.0810, lng: 80.2826},
+            {name: "Department of Health", address: "Fort St. George, Chennai", type: "health", lat: 13.0814, lng: 80.2839},
+            {name: "Department of School Education", address: "DPI Campus, Chennai", type: "education", lat: 13.0076, lng: 80.2409},
+            {name: "Housing and Urban Development Department", address: "Fort St. George, Chennai", type: "housing", lat: 13.0791, lng: 80.2852},
+            {name: "Department of Rural Development", address: "Ezhilagam, Chennai", type: "welfare", lat: 13.0690, lng: 80.2839},
+            {name: "Tamil Nadu Housing Board", address: "Nandanam, Chennai", type: "housing", lat: 13.0294, lng: 80.2392},
+            {name: "Employment and Training Department", address: "Guindy, Chennai", type: "employment", lat: 13.0067, lng: 80.2206},
+            {name: "Department of Social Welfare", address: "Teynampet, Chennai", type: "welfare", lat: 13.0410, lng: 80.2504},
+            {name: "Tamil Nadu Skill Development Corporation", address: "Guindy, Chennai", type: "employment", lat: 13.0102, lng: 80.2124},
+            {name: "Chennai Metropolitan Development Authority", address: "Egmore, Chennai", type: "housing", lat: 13.0732, lng: 80.2583},
+            {name: "Directorate of Medical and Rural Health Services", address: "Teynampet, Chennai", type: "health", lat: 13.0424, lng: 80.2537},
+            {name: "Tamil Nadu State Council for Higher Education", address: "Nungambakkam, Chennai", type: "education", lat: 13.0569, lng: 80.2425},
+            
+            // Bangalore and Gandhinagar offices
+            {name: "Department of Agriculture", address: "MS Building, Bangalore", type: "agriculture", lat: 12.9778, lng: 77.5951},
+            {name: "Department of Agriculture, Farmers Welfare", address: "Block No. 5, Gandhinagar", type: "agriculture", lat: 23.2156, lng: 72.6369},
+            
+            // Thiruporur offices
+            {name: "Thiruporur Taluk Office", address: "Thiruporur Main Road, Thiruporur", type: "revenue", lat: 12.6825, lng: 80.1915},
+            {name: "Thiruporur Primary Health Center", address: "Thiruporur Main Road, Thiruporur", type: "health", lat: 12.6808, lng: 80.1910},
+            {name: "Thiruporur Block Development Office", address: "Thiruporur Main Road, Thiruporur", type: "welfare", lat: 12.6824, lng: 80.1918},
+            {name: "Thiruporur Sub-Registrar Office", address: "Thiruporur Main Road, Thiruporur", type: "registration", lat: 12.6831, lng: 80.1922},
+            {name: "Thiruporur Government Higher Secondary School", address: "School Road, Thiruporur", type: "education", lat: 12.6805, lng: 80.1930},
+            {name: "Thiruporur Agriculture Extension Center", address: "Thiruporur-Kelambakkam Road, Thiruporur", type: "agriculture", lat: 12.6784, lng: 80.1925},
+            {name: "Thiruporur Ration Shop (PDS)", address: "Market Street, Thiruporur", type: "ration", lat: 12.6810, lng: 80.1908},
+            
+            // Padur offices
+            {name: "Padur Village Administrative Office", address: "OMR, Padur", type: "revenue", lat: 12.8248, lng: 80.2285},
+            {name: "Padur Primary Health Center", address: "Padur Main Road, Padur", type: "health", lat: 12.8254, lng: 80.2273},
+            {name: "Padur Ration Shop (PDS)", address: "Padur Main Road, Padur", type: "ration", lat: 12.8260, lng: 80.2268},
+            {name: "Padur Government School", address: "School Street, Padur", type: "education", lat: 12.8240, lng: 80.2280},
+            
+            // Additional Chennai offices
+            {name: "Zone 13 Office - Corporation of Chennai", address: "Adyar, Chennai", type: "revenue", lat: 13.0067, lng: 80.2545},
+            {name: "Tamil Nadu Civil Supplies Corporation Office", address: "CMDA Tower, Egmore, Chennai", type: "ration", lat: 13.0743, lng: 80.2614},
+            {name: "Chennai Central Sub-Registrar Office", address: "Singarachari Street, Triplicane, Chennai", type: "registration", lat: 13.0565, lng: 80.2730},
+            {name: "Chennai South Sub-Registrar Office", address: "Thiruvanmiyur, Chennai", type: "registration", lat: 12.9862, lng: 80.2590},
+            {name: "Anna Nagar Taluk Office", address: "Anna Nagar, Chennai", type: "revenue", lat: 13.0878, lng: 80.2153},
+            {name: "Velachery Ration Shop (PDS)", address: "Velachery Main Road, Chennai", type: "ration", lat: 12.9803, lng: 80.2213},
+            {name: "Tambaram Taluk Office", address: "Tambaram, Chennai", type: "revenue", lat: 12.9229, lng: 80.1275},
+            {name: "Sholinganallur Sub-Registrar Office", address: "Sholinganallur, Chennai", type: "registration", lat: 12.9010, lng: 80.2279}
+        ]
+    };
+
+    // Initialize map with default center in India
+    let map;
+    let markers = [];
+    let infoWindow;
+    let currentStateFilter = '{{ user_state }}'; // Get initial state from the template context
+
+    function initMap() {
+        const defaultCenter = { lat: 20.5937, lng: 78.9629 }; // Center of India
+        
+        map = new google.maps.Map(document.getElementById('map'), {
+            center: defaultCenter,
+            zoom: 5,
+            mapTypeId: google.maps.MapTypeId.ROADMAP,
+            mapTypeControl: true,
+            streetViewControl: true,
+            fullscreenControl: true,
+        });
+        
+        infoWindow = new google.maps.InfoWindow();
+        
+        // Initial filtering based on state
+        filterOffices();
+        
+        // Add event listeners
+        document.getElementById('searchButton').addEventListener('click', searchAddress);
+        document.getElementById('useLocationButton').addEventListener('click', useCurrentLocation);
+        document.getElementById('officeTypeSelect').addEventListener('change', filterOffices);
+        document.getElementById('radiusSelect').addEventListener('change', filterOffices);
+    }
+    
+    function filterOffices() {
+        // Clear existing markers
+        clearMarkers();
+        
+        // Get filter values
+        const officeType = document.getElementById('officeTypeSelect').value;
+        
+        // Get offices for the current state
+        let statesToShow = currentStateFilter;
+        let officesData = governmentOffices[statesToShow] || governmentOffices["All"];
+        
+        // Filter by office type if not "all"
+        if (officeType !== 'all') {
+            officesData = officesData.filter(office => office.type === officeType);
+        }
+        
+        // Update results count
+        document.getElementById('resultsTitle').textContent = 
+            `${officesData.length} ${_('Government Offices Found')}`;
+        
+        // Clear previous results
+        const officesList = document.getElementById('officesList');
+        officesList.innerHTML = '';
+        document.getElementById('initialMessage').style.display = 
+            officesData.length > 0 ? 'none' : 'block';
+        
+        // Add markers and list items for each office
+        officesData.forEach((office, i) => {
+            addMarker(office, i);
+            addOfficeToList(office, i);
+        });
+        
+        // Adjust map view if markers exist
+        if (markers.length > 0) {
+            adjustMapBounds();
+        }
+    }
+    
+    function addMarker(office, index) {
+        const marker = new google.maps.Marker({
+            position: { lat: office.lat, lng: office.lng },
+            map: map,
+            title: office.name,
+            animation: google.maps.Animation.DROP,
+            icon: getMarkerIcon(office.type)
+        });
+        
+        markers.push(marker);
+        
+        marker.addListener('click', () => {
+            const content = `
+                <div class="info-window">
+                    <h5>${office.name}</h5>
+                    <p><i class="fas fa-map-marker-alt me-2 text-danger"></i>${office.address}</p>
+                    <p><i class="fas fa-tag me-2 text-primary"></i>${getOfficeTypeLabel(office.type)}</p>
+                    <button class="btn btn-sm btn-primary get-directions-btn" 
+                            onclick="getDirections(${office.lat}, ${office.lng})">
+                        <i class="fas fa-directions me-1"></i> ${_('Get Directions')}
+                    </button>
+                </div>
+            `;
+            
+            infoWindow.setContent(content);
+            infoWindow.open(map, marker);
+        });
+    }
+    
+    function getMarkerIcon(type) {
+        // Return different colored marker icons based on office type
+        const iconBase = 'http://maps.google.com/mapfiles/ms/icons/';
+        
+        switch(type) {
+            case 'agriculture':
+                return iconBase + 'green-dot.png';
+            case 'health':
+                return iconBase + 'red-dot.png';
+            case 'education':
+                return iconBase + 'blue-dot.png';
+            case 'welfare':
+                return iconBase + 'yellow-dot.png';
+            case 'housing':
+                return iconBase + 'purple-dot.png';
+            case 'employment':
+                return iconBase + 'orange-dot.png';
+            case 'ration':
+                return iconBase + 'pink-dot.png';
+            case 'registration':
+                return iconBase + 'ltblue-dot.png';
+            case 'revenue':
+                return iconBase + 'green-dot.png';
+            default:
+                return iconBase + 'red-dot.png';
+        }
+    }
+    
+    function getOfficeTypeLabel(type) {
+        switch(type) {
+            case 'agriculture':
+                return _('Agriculture Department');
+            case 'health':
+                return _('Health Department');
+            case 'education':
+                return _('Education Department');
+            case 'welfare':
+                return _('Social Welfare Department');
+            case 'housing':
+                return _('Housing Department');
+            case 'employment':
+                return _('Employment Department');
+            case 'ration':
+                return _('Ration Shop (PDS)');
+            case 'registration':
+                return _('Registration Office');
+            case 'revenue':
+                return _('Revenue Office');
+            default:
+                return _('Government Office');
+        }
+    }
+    
+    function addOfficeToList(office, index) {
+        const officesList = document.getElementById('officesList');
+        
+        const listItem = document.createElement('a');
+        listItem.className = 'list-group-item list-group-item-action';
+        listItem.href = '#';
+        listItem.innerHTML = `
+            <div class="d-flex w-100 justify-content-between">
+                <h5 class="mb-1">${office.name}</h5>
+                <span class="badge bg-${getTypeBadgeColor(office.type)}">${getOfficeTypeLabel(office.type)}</span>
+            </div>
+            <p class="mb-1"><i class="fas fa-map-marker-alt me-2 text-danger"></i>${office.address}</p>
+            <div class="d-flex justify-content-end mt-2">
+                <button class="btn btn-sm btn-outline-primary me-2" onclick="focusMarker(${index})">
+                    <i class="fas fa-map-marked-alt me-1"></i> ${_('Show on Map')}
+                </button>
+                <button class="btn btn-sm btn-primary" onclick="getDirections(${office.lat}, ${office.lng})">
+                    <i class="fas fa-directions me-1"></i> ${_('Get Directions')}
+                </button>
+            </div>
+        `;
+        
+        listItem.addEventListener('click', (e) => {
+            if (e.target.tagName !== 'BUTTON') {
+                focusMarker(index);
+            }
+            e.preventDefault();
+        });
+        
+        officesList.appendChild(listItem);
+    }
+    
+    function getTypeBadgeColor(type) {
+        switch(type) {
+            case 'agriculture':
+                return 'success';
+            case 'health':
+                return 'danger';
+            case 'education':
+                return 'info';
+            case 'welfare':
+                return 'warning';
+            case 'housing':
+                return 'secondary';
+            case 'employment':
+                return 'primary';
+            case 'ration':
+                return 'danger';
+            case 'registration':
+                return 'info';
+            case 'revenue':
+                return 'dark';
+            default:
+                return 'dark';
+        }
+    }
+    
+    function focusMarker(index) {
+        if (markers[index]) {
+            map.setZoom(15);
+            map.setCenter(markers[index].getPosition());
+            google.maps.event.trigger(markers[index], 'click');
+        }
+    }
+    
+    function getDirections(lat, lng) {
+        window.open(`https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`, '_blank');
+    }
+    
+    function clearMarkers() {
+        for (let marker of markers) {
+            marker.setMap(null);
+        }
+        markers = [];
+    }
+    
+    function adjustMapBounds() {
+        const bounds = new google.maps.LatLngBounds();
+        for (let marker of markers) {
+            bounds.extend(marker.getPosition());
+        }
+        map.fitBounds(bounds);
+        
+        // Don't zoom in too far
+        if (map.getZoom() > 15) {
+            map.setZoom(15);
+        }
+    }
+    
+    function searchAddress() {
+        const address = document.getElementById('addressInput').value;
+        if (!address) return;
+        
+        const geocoder = new google.maps.Geocoder();
+        geocoder.geocode({ address: address + ', India' }, (results, status) => {
+            if (status === google.maps.GeocoderStatus.OK) {
+                map.setCenter(results[0].geometry.location);
+                map.setZoom(13);
+                
+                // Place a marker at the searched location
+                const marker = new google.maps.Marker({
+                    map: map,
+                    position: results[0].geometry.location,
+                    animation: google.maps.Animation.DROP,
+                    icon: 'http://maps.google.com/mapfiles/ms/icons/blue-dot.png'
+                });
+                
+                // Find nearby offices
+                findNearbyOffices(results[0].geometry.location);
+            } else {
+                alert(_('Could not find the location. Please try another search.'));
+            }
+        });
+    }
+    
+    function useCurrentLocation() {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const pos = {
+                        lat: position.coords.latitude,
+                        lng: position.coords.longitude
+                    };
+                    
+                    map.setCenter(pos);
+                    map.setZoom(13);
+                    
+                    // Place a marker at the user's location
+                    const marker = new google.maps.Marker({
+                        map: map,
+                        position: pos,
+                        animation: google.maps.Animation.DROP,
+                        icon: 'http://maps.google.com/mapfiles/ms/icons/blue-dot.png'
+                    });
+                    
+                    // Find nearby offices
+                    findNearbyOffices(pos);
+                },
+                () => {
+                    alert(_('Error: The Geolocation service failed. Please allow location access.'));
+                }
+            );
+        } else {
+            alert(_('Error: Your browser does not support geolocation.'));
+        }
+    }
+    
+    function findNearbyOffices(location) {
+        // Get all the offices for the current state
+        let statesToShow = currentStateFilter;
+        let officesData = governmentOffices[statesToShow] || governmentOffices["All"];
+        
+        // Filter by office type if necessary
+        const officeType = document.getElementById('officeTypeSelect').value;
+        if (officeType !== 'all') {
+            officesData = officesData.filter(office => office.type === officeType);
+        }
+        
+        // Get the search radius
+        const radius = parseInt(document.getElementById('radiusSelect').value);
+        
+        // Calculate distance for each office and filter by radius
+        const nearbyOffices = officesData.filter(office => {
+            // Check if location is a Google Maps LatLng object or a simple object
+            let lat, lng;
+            if (typeof location.lat === 'function') {
+                // It's a Google Maps LatLng object
+                lat = location.lat();
+                lng = location.lng();
+            } else {
+                // It's a simple object with lat/lng properties
+                lat = location.lat;
+                lng = location.lng;
+            }
+            
+            const distance = calculateDistance(
+                lat, lng,
+                office.lat, office.lng
+            );
+            return distance <= radius;
+        });
+        
+        // Update results count
+        document.getElementById('resultsTitle').textContent = 
+            `${nearbyOffices.length} ${_('Government Offices Found')} (${_('Within')} ${radius}km)`;
+        
+        // Clear existing markers and results
+        clearMarkers();
+        const officesList = document.getElementById('officesList');
+        officesList.innerHTML = '';
+        document.getElementById('initialMessage').style.display = 
+            nearbyOffices.length > 0 ? 'none' : 'block';
+        
+        // Add the user's location marker
+        const userMarker = new google.maps.Marker({
+            position: location,
+            map: map,
+            title: _('Your Location'),
+            animation: google.maps.Animation.DROP,
+            icon: 'http://maps.google.com/mapfiles/ms/icons/blue-dot.png'
+        });
+        
+        markers.push(userMarker);
+        
+        // Add markers and list items for nearby offices
+        nearbyOffices.forEach((office, i) => {
+            addMarker(office, i + 1); // +1 because index 0 is the user marker
+            addOfficeToList(office, i + 1);
+        });
+        
+        // Adjust map view
+        adjustMapBounds();
+    }
+    
+    function calculateDistance(lat1, lon1, lat2, lon2) {
+        // Haversine formula to calculate distance between two points in kilometers
+        const R = 6371; // Earth's radius in km
+        const dLat = toRad(lat2 - lat1);
+        const dLon = toRad(lon2 - lon1);
+        const a = 
+            Math.sin(dLat/2) * Math.sin(dLat/2) +
+            Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * 
+            Math.sin(dLon/2) * Math.sin(dLon/2); 
+        const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)); 
+        const d = R * c;
+        return d;
+    }
+    
+    function toRad(value) {
+        return value * Math.PI / 180;
+    }
+    
+    // Helper function for translations in JavaScript
+    function _(text) {
+        // This is a simple implementation
+        // In a real app, you would use a proper i18n JavaScript library
+        return text;
+    }
+
+    // Load the Google Maps API
+    function loadGoogleMapsScript() {
+        const script = document.createElement('script');
+        
+        // Note: In production, replace GOOGLE_MAPS_API_KEY with your actual API key
+        const apiKey = '{{ google_maps_api_key | default("") }}';
+        
+        if (apiKey) {
+            script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&callback=initMap&libraries=places`;
+        } else {
+            // For development/demo purposes, you can load without API key with limited functionality
+            script.src = 'https://maps.googleapis.com/maps/api/js?callback=initMap&libraries=places';
+            
+            // Add a note for users
+            const apiKeyNotice = document.createElement('div');
+            apiKeyNotice.className = 'alert alert-warning text-center mb-4';
+            apiKeyNotice.innerHTML = `
+                <i class="fas fa-exclamation-triangle me-2"></i>
+                ${_('Note: For full functionality, a Google Maps API key is required. This is a development preview with usage limitations.')}
+            `;
+            document.getElementById('map-container').before(apiKeyNotice);
+        }
+        
+        script.defer = true;
+        script.async = true;
+        document.head.appendChild(script);
+    }
+
+    // Call the function to load the Maps API
+    document.addEventListener('DOMContentLoaded', loadGoogleMapsScript);
+</script>
+{% endblock %}

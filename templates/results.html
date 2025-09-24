@@ -1,0 +1,199 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Eligible Schemes') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <div class="card shadow-lg border-0 mb-4">
+            <div class="card-header bg-success text-white">
+                <h2 class="text-center mb-0">{{ _('Your Eligible Government Schemes') }}</h2>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-success">
+                    <i class="fas fa-check-circle me-2"></i>
+                    {{ _('Based on your profile, we have found the following schemes you may be eligible for.') }}
+                </div>
+                
+                <!-- User Information Summary -->
+                <div class="card mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">{{ _('Your Profile Summary') }}</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Name') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.name }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('State') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.state }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Age') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.age }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Education') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.education }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Caste') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.caste }}</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Annual Income') }}:</span> 
+                                        <span class="fw-bold">₹{{ user_data.salary|int }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Marital Status') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.marital_status }}</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        <span>{{ _('Date of Birth') }}:</span> 
+                                        <span class="fw-bold">{{ user_data.dob }}</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        {% if user_data.subscribed %}
+                        <div class="alert alert-success mt-3 mb-0">
+                            <i class="fas fa-bell me-2"></i>
+                            {{ _('You have subscribed to email notifications. We will notify you when new schemes matching your profile are added.') }}
+                        </div>
+                        {% else %}
+                        <div class="alert alert-info mt-3 mb-0">
+                            <i class="fas fa-bell-slash me-2"></i>
+                            {{ _('To receive notifications about new schemes that match your profile, go back and check the subscription option.') }}
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                
+                <!-- Eligible Schemes -->
+                {% if schemes %}
+                    <h3 class="text-center mb-4">
+                        {% if scheme_type and scheme_type != 'All' %}
+                            {{ _('We found') }} {{ schemes|length }} {{ scheme_type }} {{ _('scheme(s) you may be eligible for') }}
+                        {% else %}
+                            {{ _('We found') }} {{ schemes|length }} {{ _('scheme(s) you may be eligible for') }}
+                        {% endif %}
+                    </h3>
+                    
+                    <div class="row">
+                        {% for scheme in schemes %}
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 border-0 shadow-sm scheme-card">
+                                <div class="card-header bg-info text-white">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <h5 class="mb-0">{{ scheme.name }}</h5>
+                                        <span class="badge bg-light text-dark">{{ scheme.scheme_type }}</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <p>{{ scheme.description }}</p>
+                                    
+                                    <h6 class="mt-3">{{ _('Eligibility Criteria') }}:</h6>
+                                    <ul class="list-group list-group-flush mb-3">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('Age Range') }}:</span>
+                                            <span>{{ scheme.eligibility_age_min }} - {{ scheme.eligibility_age_max }} {{ _('years') }}</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('Maximum Annual Income') }}:</span>
+                                            <span>₹{{ scheme.eligibility_income_max|int }}</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('State') }}:</span>
+                                            <span>{{ scheme.eligibility_state }}</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('Marital Status') }}:</span>
+                                            <span>{{ scheme.eligibility_marital_status }}</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('Education') }}:</span>
+                                            <span>{{ scheme.education }}</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span>{{ _('Marital Status') }}:</span>
+                                            <span>{{ scheme.caste }}</span>
+                                        </li>
+
+                                    </ul>
+                                    
+                                    <p class="mb-0"><strong>{{ _('Department') }}:</strong> {{ scheme.department }}</p>
+                                </div>
+                                <div class="card-footer bg-light">
+                                    <div class="d-flex gap-2">
+                                        <a href="{{ url_for('scheme_details', id=scheme.id) }}" class="btn btn-info flex-grow-1">
+                                            <i class="fas fa-info-circle me-2"></i>{{ _('View Details') }}
+                                        </a>
+                                        <a href="{{ scheme.website }}" target="_blank" class="btn btn-primary flex-grow-1">
+                                            <i class="fas fa-external-link-alt me-2"></i>{{ _('Official Website') }}
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <div class="alert alert-warning text-center">
+                        <i class="fas fa-exclamation-circle fa-2x mb-3"></i>
+                        <h4>{{ _('No Matching Schemes Found') }}</h4>
+                        <p>{{ _('Based on the information you provided, we could not find any government schemes that match your profile.') }}</p>
+                        <p>{{ _('Try adjusting your criteria or check back later as new schemes are added regularly.') }}</p>
+                    </div>
+                {% endif %}
+                
+                <div class="text-center mt-4">
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="{{ url_for('index') }}" class="btn btn-outline-primary">
+                            <i class="fas fa-arrow-left me-2"></i>{{ _('Start New Search') }}
+                        </a>
+                        <a href="{{ url_for('government_offices_map', state=user_data.state) }}" class="btn btn-success">
+                            <i class="fas fa-map-marker-alt me-2"></i>{{ _('Find Nearby Government Offices') }}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Disclaimer -->
+        <div class="alert alert-warning mb-4" role="alert">
+            <h5><i class="fas fa-info-circle me-2"></i>{{ _('Disclaimer') }}</h5>
+            <p class="mb-0">{{ _('This tool provides an indicative list of schemes you may be eligible for based on the information provided. Actual eligibility will be determined by the respective government departments upon application.') }}</p>
+        </div>
+        
+        <!-- Share Results -->
+        <div class="card border-0 shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">{{ _('Share These Results') }}</h5>
+            </div>
+            <div class="card-body text-center">
+                <p>{{ _('Help others discover government schemes by sharing this tool') }}</p>
+                <div class="d-flex justify-content-center gap-2">
+                    <button class="btn btn-outline-primary">
+                        <i class="fab fa-facebook-f me-2"></i>{{ _('Share on Facebook') }}
+                    </button>
+                    <button class="btn btn-outline-info">
+                        <i class="fab fa-twitter me-2"></i>{{ _('Share on Twitter') }}
+                    </button>
+                    <button class="btn btn-outline-success">
+                        <i class="fab fa-whatsapp me-2"></i>{{ _('Share on WhatsApp') }}
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

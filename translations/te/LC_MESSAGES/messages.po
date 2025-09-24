@@ -1,0 +1,265 @@
+# Telugu translations for Indian Government Schemes Finder.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-05-07 19:40+0000\n"
+"PO-Revision-Date: 2025-05-07 19:40+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: te\n"
+"Language-Team: te <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Base template translations
+msgid "Indian Government Schemes Finder"
+msgstr "భారతీయ ప్రభుత్వ పథకాల శోధక"
+
+msgid "Home"
+msgstr "హోమ్"
+
+msgid "Office Locator"
+msgstr "కార్యాలయ నిర్ధారిణి"
+
+msgid "Language"
+msgstr "భాష"
+
+msgid "Account"
+msgstr "ఖాతా"
+
+msgid "Profile"
+msgstr "ప్రొఫైల్"
+
+msgid "Logout"
+msgstr "లాగ్అవుట్"
+
+msgid "Login"
+msgstr "లాగిన్"
+
+msgid "Register"
+msgstr "నమోదు చేయండి"
+
+msgid "Quick Links"
+msgstr "త్వరిత లింక్‌లు"
+
+msgid "Admin Panel"
+msgstr "అడ్మిన్ ప్యానెల్"
+
+msgid "Privacy Policy"
+msgstr "గోప్యతా విధానం"
+
+msgid "Terms of Service"
+msgstr "సేవా నిబంధనలు"
+
+msgid "Contact"
+msgstr "సంప్రదించండి"
+
+#: Index page translations
+msgid "Discover government schemes and welfare programs you may be eligible for based on your profile. Get detailed information on benefits, eligibility, and application process."
+msgstr "మీ ప్రొఫైల్ ఆధారంగా మీరు అర్హత పొందే ప్రభుత్వ పథకాలు మరియు సంక్షేమ కార్యక్రమాలను కనుగొనండి. ప్రయోజనాలు, అర్హత మరియు దరఖాస్తు ప్రక్రియపై వివరణాత్మక సమాచారాన్ని పొందండి."
+
+msgid "Select the type of schemes you are interested in to get started."
+msgstr "ప్రారంభించడానికి మీరు ఆసక్తి చూపే పథకాల రకాన్ని ఎంచుకోండి."
+
+msgid "Find schemes related to"
+msgstr "కి సంబంధించిన పథకాలను కనుగొనండి"
+
+msgid "Find Schemes"
+msgstr "పథకాలను కనుగొనండి"
+
+msgid "Why Use This Service?"
+msgstr "ఈ సేవను ఎందుకు ఉపయోగించాలి?"
+
+msgid "Easy to Find"
+msgstr "కనుగొనడానికి సులభం"
+
+msgid "Find all schemes you're eligible for in one place"
+msgstr "మీరు అర్హత పొందిన అన్ని పథకాలను ఒకే చోట కనుగొనండి"
+
+msgid "Personalized Results"
+msgstr "వ్యక్తిగతీకరించిన ఫలితాలు"
+
+msgid "Results tailored to your specific circumstances"
+msgstr "మీ నిర్దిష్ట పరిస్థితులకు అనుగుణంగా ఫలితాలు"
+
+msgid "Stay Updated"
+msgstr "నవీకరించబడి ఉండండి"
+
+msgid "Get notified about new schemes you may be eligible for"
+msgstr "మీరు అర్హత పొందగల కొత్త పథకాల గురించి తెలియజేయబడండి"
+
+msgid "Frequently Asked Questions"
+msgstr "తరచుగా అడిగే ప్రశ్నలు"
+
+msgid "How does this service work?"
+msgstr "ఈ సేవ ఎలా పనిచేస్తుంది?"
+
+msgid "Our service helps you find government schemes and welfare programs that you may be eligible for based on your profile information. Simply select the type of schemes you are interested in, provide your details, and we will show you a list of schemes that match your eligibility criteria."
+msgstr "మీ ప్రొఫైల్ సమాచారం ఆధారంగా మీరు అర్హత పొందగల ప్రభుత్వ పథకాలు మరియు సంక్షేమ కార్యక్రమాలను కనుగొనడానికి మా సేవ మీకు సహాయపడుతుంది. మీరు ఆసక్తి చూపే పథకాల రకాన్ని ఎంచుకోండి, మీ వివరాలను అందించండి మరియు మీ అర్హత ప్రమాణాలకు సరిపోలే పథకాల జాబితాను మేము మీకు చూపిస్తాము."
+
+msgid "Is my information secure?"
+msgstr "నా సమాచారం సురక్షితమేనా?"
+
+msgid "Yes, your information is secure. We do not share your personal information with third parties. Your data is only used to find schemes that match your eligibility criteria. If you opt in for email notifications, we will use your email address to send you updates about new schemes you may be eligible for."
+msgstr "అవును, మీ సమాచారం సురక్షితం. మేము మీ వ్యక్తిగత సమాచారాన్ని మూడవ పక్షాలతో పంచుకోము. మీ అర్హత ప్రమాణాలకు సరిపోలే పథకాలను కనుగొనడానికి మాత్రమే మీ డేటా ఉపయోగించబడుతుంది. మీరు ఇమెయిల్ నోటిఫికేషన్‌లకు ఎంచుకుంటే, మీరు అర్హత పొందగల కొత్త పథకాల గురించి నవీకరణలను మీకు పంపడానికి మేము మీ ఇమెయిల్ చిరునామాను ఉపయోగిస్తాము."
+
+#: Scheme types translations
+msgid "General Schemes"
+msgstr "సాధారణ పథకాలు"
+
+msgid "Female Welfare"
+msgstr "మహిళా సంక్షేమం"
+
+msgid "Agriculture & Farming"
+msgstr "వ్యవసాయం & పంటలు"
+
+msgid "Education & Scholarship"
+msgstr "విద్య & స్కాలర్‌షిప్"
+
+msgid "Healthcare & Medical"
+msgstr "ఆరోగ్య సంరక్షణ & వైద్యం"
+
+msgid "Housing & Shelter"
+msgstr "గృహనిర్మాణం & ఆశ్రయం"
+
+msgid "Business & Startups"
+msgstr "వ్యాపారం & స్టార్టప్‌లు"
+
+msgid "Employment & Skill"
+msgstr "ఉపాధి & నైపుణ్యం"
+
+msgid "Pension & Retirement"
+msgstr "పెన్షన్ & పదవీ విరమణ"
+
+msgid "Disability Welfare"
+msgstr "వికలాంగుల సంక్షేమం"
+
+#: User form translations
+msgid "Your Details"
+msgstr "మీ వివరాలు"
+
+msgid "Name"
+msgstr "పేరు"
+
+msgid "Email"
+msgstr "ఇమెయిల్"
+
+msgid "Mobile"
+msgstr "మొబైల్"
+
+msgid "Date of Birth"
+msgstr "పుట్టిన తేది"
+
+msgid "Age"
+msgstr "వయస్సు"
+
+msgid "Monthly Income (₹)"
+msgstr "నెలవారీ ఆదాయం (₹)"
+
+msgid "State"
+msgstr "రాష్ట్రం"
+
+msgid "Marital Status"
+msgstr "వైవాహిక స్థితి"
+
+msgid "Education Level"
+msgstr "విద్యా స్థాయి"
+
+msgid "Caste Category"
+msgstr "కులం వర్గం"
+
+msgid "Subscribe for updates on new schemes"
+msgstr "కొత్త పథకాలపై నవీకరణల కోసం సబ్‌స్క్రైబ్ చేయండి"
+
+msgid "Find eligible schemes"
+msgstr "అర్హత ఉన్న పథకాలను కనుగొనండి"
+
+#: Office Locator translations
+msgid "Government Office Locator"
+msgstr "ప్రభుత్వ కార్యాలయ నిర్ధారిణి"
+
+msgid "Find Offices"
+msgstr "కార్యాలయాలను కనుగొనండి"
+
+msgid "Location"
+msgstr "ప్రదేశం"
+
+msgid "All Locations"
+msgstr "అన్ని ప్రదేశాలు"
+
+msgid "Chennai"
+msgstr "చెన్నై"
+
+msgid "Thiruporur"
+msgstr "తిరుపోరూర్"
+
+msgid "Padur"
+msgstr "పాడూర్"
+
+msgid "Office Type"
+msgstr "కార్యాలయ రకం"
+
+msgid "All Types"
+msgstr "అన్ని రకాలు"
+
+msgid "District Collector Office"
+msgstr "జిల్లా కలెక్టర్ కార్యాలయం"
+
+msgid "Tehsil/Taluka Office"
+msgstr "తహసీల్/తాలూకా కార్యాలయం"
+
+msgid "Municipal Office"
+msgstr "మున్సిపల్ కార్యాలయం"
+
+msgid "Panchayat Office"
+msgstr "పంచాయతీ కార్యాలయం"
+
+msgid "Agriculture Department"
+msgstr "వ్యవసాయ శాఖ"
+
+msgid "Education Department"
+msgstr "విద్యా శాఖ"
+
+msgid "Government School"
+msgstr "ప్రభుత్వ పాఠశాల"
+
+msgid "Health Department"
+msgstr "ఆరోగ్య శాఖ"
+
+msgid "Government Hospital"
+msgstr "ప్రభుత్వ ఆసుపత్రి"
+
+msgid "Social Welfare Department"
+msgstr "సాంఘిక సంక్షేమ శాఖ"
+
+msgid "Use my current location"
+msgstr "నా ప్రస్తుత స్థానాన్ని ఉపయోగించండి"
+
+msgid "Office Locations"
+msgstr "కార్యాలయ ప్రదేశాలు"
+
+msgid "Found Offices"
+msgstr "కనుగొన్న కార్యాలయాలు"
+
+msgid "Office Name"
+msgstr "కార్యాలయం పేరు"
+
+msgid "Address"
+msgstr "చిరునామా"
+
+msgid "Contact"
+msgstr "సంప్రదింపు"
+
+msgid "Opening Hours"
+msgstr "తెరిచే సమయాలు"
+
+msgid "Actions"
+msgstr "చర్యలు"
+
+msgid "No government offices found with the selected criteria."
+msgstr "ఎంచుకున్న ప్రమాణాలతో ఏ ప్రభుత్వ కార్యాలయాలు కనుగొనబడలేదు."

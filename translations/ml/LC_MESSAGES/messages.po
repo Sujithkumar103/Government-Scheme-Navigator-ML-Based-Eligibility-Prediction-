@@ -1,0 +1,265 @@
+# Malayalam translations for Indian Government Schemes Finder.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-05-07 19:40+0000\n"
+"PO-Revision-Date: 2025-05-07 19:40+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ml\n"
+"Language-Team: ml <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Base template translations
+msgid "Indian Government Schemes Finder"
+msgstr "ഇന്ത്യൻ ഗവൺമെന്റ് പദ്ധതികൾ കണ്ടെത്തൽ"
+
+msgid "Home"
+msgstr "ഹോം"
+
+msgid "Office Locator"
+msgstr "ഓഫീസ് ലൊക്കേറ്റർ"
+
+msgid "Language"
+msgstr "ഭാഷ"
+
+msgid "Account"
+msgstr "അക്കൗണ്ട്"
+
+msgid "Profile"
+msgstr "പ്രൊഫൈൽ"
+
+msgid "Logout"
+msgstr "ലോഗൗട്ട്"
+
+msgid "Login"
+msgstr "ലോഗിൻ"
+
+msgid "Register"
+msgstr "രജിസ്റ്റർ ചെയ്യുക"
+
+msgid "Quick Links"
+msgstr "ദ്രുത ലിങ്കുകൾ"
+
+msgid "Admin Panel"
+msgstr "അഡ്മിൻ പാനൽ"
+
+msgid "Privacy Policy"
+msgstr "സ്വകാര്യതാ നയം"
+
+msgid "Terms of Service"
+msgstr "സേവന നിബന്ധനകൾ"
+
+msgid "Contact"
+msgstr "ബന്ധപ്പെടുക"
+
+#: Index page translations
+msgid "Discover government schemes and welfare programs you may be eligible for based on your profile. Get detailed information on benefits, eligibility, and application process."
+msgstr "നിങ്ങളുടെ പ്രൊഫൈലിന്റെ അടിസ്ഥാനത്തിൽ നിങ്ങൾക്ക് യോഗ്യതയുണ്ടായേക്കാവുന്ന സർക്കാർ പദ്ധതികളും ക്ഷേമ പരിപാടികളും കണ്ടെത്തുക. ആനുകൂല്യങ്ങൾ, യോഗ്യത, അപേക്ഷാ പ്രക്രിയ എന്നിവയെക്കുറിച്ചുള്ള വിശദമായ വിവരങ്ങൾ നേടുക."
+
+msgid "Select the type of schemes you are interested in to get started."
+msgstr "ആരംഭിക്കുന്നതിന് നിങ്ങൾ താൽപ്പര്യമുള്ള പദ്ധതികളുടെ തരം തിരഞ്ഞെടുക്കുക."
+
+msgid "Find schemes related to"
+msgstr "ഇതുമായി ബന്ധപ്പെട്ട പദ്ധതികൾ കണ്ടെത്തുക"
+
+msgid "Find Schemes"
+msgstr "പദ്ധതികൾ കണ്ടെത്തുക"
+
+msgid "Why Use This Service?"
+msgstr "എന്തുകൊണ്ട് ഈ സേവനം ഉപയോഗിക്കണം?"
+
+msgid "Easy to Find"
+msgstr "കണ്ടെത്താൻ എളുപ്പം"
+
+msgid "Find all schemes you're eligible for in one place"
+msgstr "നിങ്ങൾക്ക് യോഗ്യതയുള്ള എല്ലാ പദ്ധതികളും ഒരിടത്ത് കണ്ടെത്തുക"
+
+msgid "Personalized Results"
+msgstr "വ്യക്തിഗത ഫലങ്ങൾ"
+
+msgid "Results tailored to your specific circumstances"
+msgstr "നിങ്ങളുടെ പ്രത്യേക സാഹചര്യങ്ങൾക്ക് അനുസൃതമായ ഫലങ്ങൾ"
+
+msgid "Stay Updated"
+msgstr "അപ്‌ഡേറ്റ് ചെയ്തതായി തുടരുക"
+
+msgid "Get notified about new schemes you may be eligible for"
+msgstr "നിങ്ങൾക്ക് യോഗ്യതയുണ്ടായേക്കാവുന്ന പുതിയ പദ്ധതികളെക്കുറിച്ച് അറിയിപ്പ് ലഭിക്കുക"
+
+msgid "Frequently Asked Questions"
+msgstr "പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ"
+
+msgid "How does this service work?"
+msgstr "ഈ സേവനം എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?"
+
+msgid "Our service helps you find government schemes and welfare programs that you may be eligible for based on your profile information. Simply select the type of schemes you are interested in, provide your details, and we will show you a list of schemes that match your eligibility criteria."
+msgstr "നിങ്ങളുടെ പ്രൊഫൈൽ വിവരങ്ങളുടെ അടിസ്ഥാനത്തിൽ നിങ്ങൾക്ക് യോഗ്യതയുണ്ടായേക്കാവുന്ന സർക്കാർ പദ്ധതികളും ക്ഷേമ പരിപാടികളും കണ്ടെത്താൻ ഞങ്ങളുടെ സേവനം നിങ്ങളെ സഹായിക്കുന്നു. നിങ്ങൾ താൽപ്പര്യമുള്ള പദ്ധതികളുടെ തരം തിരഞ്ഞെടുക്കുക, നിങ്ങളുടെ വിശദാംശങ്ങൾ നൽകുക, നിങ്ങളുടെ യോഗ്യതാ മാനദണ്ഡങ്ങളുമായി പൊരുത്തപ്പെടുന്ന പദ്ധതികളുടെ ഒരു ലിസ്റ്റ് ഞങ്ങൾ നിങ്ങൾക്ക് കാണിക്കും."
+
+msgid "Is my information secure?"
+msgstr "എന്റെ വിവരങ്ങൾ സുരക്ഷിതമാണോ?"
+
+msgid "Yes, your information is secure. We do not share your personal information with third parties. Your data is only used to find schemes that match your eligibility criteria. If you opt in for email notifications, we will use your email address to send you updates about new schemes you may be eligible for."
+msgstr "അതേ, നിങ്ങളുടെ വിവരങ്ങൾ സുരക്ഷിതമാണ്. ഞങ്ങൾ നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ മൂന്നാം കക്ഷികളുമായി പങ്കിടുന്നില്ല. നിങ്ങളുടെ യോഗ്യതാ മാനദണ്ഡങ്ങളുമായി പൊരുത്തപ്പെടുന്ന പദ്ധതികൾ കണ്ടെത്താൻ മാത്രമേ നിങ്ങളുടെ ഡാറ്റ ഉപയോഗിക്കൂ. നിങ്ങൾ ഇമെയിൽ അറിയിപ്പുകൾക്കായി ഓപ്റ്റ് ഇൻ ചെയ്താൽ, നിങ്ങൾക്ക് യോഗ്യതയുണ്ടായേക്കാവുന്ന പുതിയ പദ്ധതികളെക്കുറിച്ചുള്ള അപ്‌ഡേറ്റുകൾ നിങ്ങൾക്ക് അയയ്‌ക്കുന്നതിന് ഞങ്ങൾ നിങ്ങളുടെ ഇമെയിൽ വിലാസം ഉപയോഗിക്കും."
+
+#: Scheme types translations
+msgid "General Schemes"
+msgstr "പൊതു പദ്ധതികൾ"
+
+msgid "Female Welfare"
+msgstr "സ്ത്രീ ക്ഷേമം"
+
+msgid "Agriculture & Farming"
+msgstr "കൃഷിയും കൃഷിയും"
+
+msgid "Education & Scholarship"
+msgstr "വിദ്യാഭ്യാസവും സ്കോളർഷിപ്പും"
+
+msgid "Healthcare & Medical"
+msgstr "ആരോഗ്യ പരിരക്ഷയും മെഡിക്കലും"
+
+msgid "Housing & Shelter"
+msgstr "ഭവനവും അഭയവും"
+
+msgid "Business & Startups"
+msgstr "ബിസിനസും സ്റ്റാർട്ടപ്പുകളും"
+
+msgid "Employment & Skill"
+msgstr "തൊഴിലും നൈപുണ്യവും"
+
+msgid "Pension & Retirement"
+msgstr "പെൻഷനും വിരമിക്കലും"
+
+msgid "Disability Welfare"
+msgstr "വൈകല്യ ക്ഷേമം"
+
+#: User form translations
+msgid "Your Details"
+msgstr "നിങ്ങളുടെ വിശദാംശങ്ങൾ"
+
+msgid "Name"
+msgstr "പേര്"
+
+msgid "Email"
+msgstr "ഇമെയിൽ"
+
+msgid "Mobile"
+msgstr "മൊബൈൽ"
+
+msgid "Date of Birth"
+msgstr "ജനനത്തീയതി"
+
+msgid "Age"
+msgstr "പ്രായം"
+
+msgid "Monthly Income (₹)"
+msgstr "പ്രതിമാസ വരുമാനം (₹)"
+
+msgid "State"
+msgstr "സംസ്ഥാനം"
+
+msgid "Marital Status"
+msgstr "വൈവാഹിക നില"
+
+msgid "Education Level"
+msgstr "വിദ്യാഭ്യാസ നിലവാരം"
+
+msgid "Caste Category"
+msgstr "ജാതി വിഭാഗം"
+
+msgid "Subscribe for updates on new schemes"
+msgstr "പുതിയ പദ്ധതികളിലെ അപ്‌ഡേറ്റുകൾക്കായി സബ്‌സ്‌ക്രൈബ് ചെയ്യുക"
+
+msgid "Find eligible schemes"
+msgstr "യോഗ്യമായ പദ്ധതികൾ കണ്ടെത്തുക"
+
+#: Office Locator translations
+msgid "Government Office Locator"
+msgstr "സർക്കാർ ഓഫീസ് ലൊക്കേറ്റർ"
+
+msgid "Find Offices"
+msgstr "ഓഫീസുകൾ കണ്ടെത്തുക"
+
+msgid "Location"
+msgstr "സ്ഥലം"
+
+msgid "All Locations"
+msgstr "എല്ലാ സ്ഥലങ്ങളും"
+
+msgid "Chennai"
+msgstr "ചെന്നൈ"
+
+msgid "Thiruporur"
+msgstr "തിരുപ്പോരൂർ"
+
+msgid "Padur"
+msgstr "പാടൂർ"
+
+msgid "Office Type"
+msgstr "ഓഫീസ് തരം"
+
+msgid "All Types"
+msgstr "എല്ലാ തരങ്ങളും"
+
+msgid "District Collector Office"
+msgstr "ജില്ലാ കളക്ടർ ഓഫീസ്"
+
+msgid "Tehsil/Taluka Office"
+msgstr "താലൂക്ക് ഓഫീസ്"
+
+msgid "Municipal Office"
+msgstr "മുനിസിപ്പൽ ഓഫീസ്"
+
+msgid "Panchayat Office"
+msgstr "പഞ്ചായത്ത് ഓഫീസ്"
+
+msgid "Agriculture Department"
+msgstr "കൃഷി വകുപ്പ്"
+
+msgid "Education Department"
+msgstr "വിദ്യാഭ്യാസ വകുപ്പ്"
+
+msgid "Government School"
+msgstr "സർക്കാർ സ്കൂൾ"
+
+msgid "Health Department"
+msgstr "ആരോഗ്യ വകുപ്പ്"
+
+msgid "Government Hospital"
+msgstr "സർക്കാർ ആശുപത്രി"
+
+msgid "Social Welfare Department"
+msgstr "സാമൂഹ്യക്ഷേമ വകുപ്പ്"
+
+msgid "Use my current location"
+msgstr "എന്റെ നിലവിലെ സ്ഥലം ഉപയോഗിക്കുക"
+
+msgid "Office Locations"
+msgstr "ഓഫീസ് സ്ഥലങ്ങൾ"
+
+msgid "Found Offices"
+msgstr "കണ്ടെത്തിയ ഓഫീസുകൾ"
+
+msgid "Office Name"
+msgstr "ഓഫീസ് പേര്"
+
+msgid "Address"
+msgstr "വിലാസം"
+
+msgid "Contact"
+msgstr "ബന്ധപ്പെടുക"
+
+msgid "Opening Hours"
+msgstr "പ്രവർത്തന സമയം"
+
+msgid "Actions"
+msgstr "പ്രവർത്തനങ്ങൾ"
+
+msgid "No government offices found with the selected criteria."
+msgstr "തിരഞ്ഞെടുത്ത മാനദണ്ഡങ്ങൾ ഉപയോഗിച്ച് സർക്കാർ ഓഫീസുകളൊന്നും കണ്ടെത്തിയില്ല."

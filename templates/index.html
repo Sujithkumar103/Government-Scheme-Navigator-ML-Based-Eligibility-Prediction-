@@ -1,0 +1,144 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Home') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block nav_home_active %}active{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-md-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-body p-4 text-center">
+                <i class="fas fa-landmark fa-4x text-primary mb-3"></i>
+                <h1 class="display-5 fw-bold">{{ _('Indian Government Schemes Finder') }}</h1>
+                <p class="lead">{{ _('Discover government schemes and welfare programs you may be eligible for based on your profile. Get detailed information on benefits, eligibility, and application process.') }}</p>
+                <hr class="my-4">
+                <p>{{ _('Select the type of schemes you are interested in to get started.') }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+    {% for scheme_type in scheme_types %}
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <div class="rounded-circle bg-{{ scheme_type.color }} d-inline-flex justify-content-center align-items-center mb-3" style="width: 80px; height: 80px;">
+                    <i class="fas {{ scheme_type.icon }} fa-2x text-white"></i>
+                </div>
+                <h4 class="card-title">{{ scheme_type.name }}</h4>
+                <p class="card-text text-muted">{{ _('Find schemes related to') }} {{ scheme_type.name }}</p>
+                <a href="{{ url_for('routes.user_form', scheme_type=scheme_type.id) }}" class="btn btn-primary btn-lg mt-2">
+                    <i class="fas fa-search me-2"></i>{{ _('Find Schemes') }}
+                </a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-12">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="fas fa-info-circle me-2"></i>{{ _('Why Use This Service?') }}</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3 text-center mb-3 mb-md-0">
+                        <div class="rounded-circle bg-info d-inline-flex justify-content-center align-items-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-search fa-2x text-white"></i>
+                        </div>
+                        <h5>{{ _('Easy to Find') }}</h5>
+                        <p class="text-muted">{{ _('Find all schemes you\'re eligible for in one place') }}</p>
+                    </div>
+                    <div class="col-md-3 text-center mb-3 mb-md-0">
+                        <div class="rounded-circle bg-success d-inline-flex justify-content-center align-items-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-clipboard-check fa-2x text-white"></i>
+                        </div>
+                        <h5>{{ _('Personalized Results') }}</h5>
+                        <p class="text-muted">{{ _('Results tailored to your specific circumstances') }}</p>
+                    </div>
+                    <div class="col-md-3 text-center mb-3 mb-md-0">
+                        <div class="rounded-circle bg-warning d-inline-flex justify-content-center align-items-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-bell fa-2x text-white"></i>
+                        </div>
+                        <h5>{{ _('Stay Updated') }}</h5>
+                        <p class="text-muted">{{ _('Get notified about new schemes you may be eligible for') }}</p>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <div class="rounded-circle bg-danger d-inline-flex justify-content-center align-items-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-map-marked-alt fa-2x text-white"></i>
+                        </div>
+                        <h5>{{ _('Office Locator') }}</h5>
+                        <p class="text-muted">{{ _('Find nearest government offices to apply') }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="fas fa-question-circle me-2"></i>{{ _('Frequently Asked Questions') }}</h4>
+            </div>
+            <div class="card-body">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">
+                                {{ _('How does this service work?') }}
+                            </button>
+                        </h2>
+                        <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ _('Our service helps you find government schemes and welfare programs that you may be eligible for based on your profile information. Simply select the type of schemes you are interested in, provide your details, and we will show you a list of schemes that match your eligibility criteria.') }}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                                {{ _('Is my information secure?') }}
+                            </button>
+                        </h2>
+                        <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ _('Yes, your information is secure. We do not share your personal information with third parties. Your data is only used to find schemes that match your eligibility criteria. If you opt in for email notifications, we will use your email address to send you updates about new schemes you may be eligible for.') }}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">
+                                {{ _('How can I apply for these schemes?') }}
+                            </button>
+                        </h2>
+                        <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ _('Each scheme has its own application process. After finding eligible schemes, you can click on a scheme to view detailed information, including steps to apply, required documents, and official website links. You can also use our Office Locator to find the nearest government offices where you can apply for these schemes.') }}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour">
+                                {{ _('What if I\'m not eligible for any schemes?') }}
+                            </button>
+                        </h2>
+                        <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ _('If you\'re not eligible for any schemes based on your current profile, we recommend checking back regularly as new schemes are introduced frequently. You can also subscribe to our notification service to get updates about new schemes that you may be eligible for in the future.') }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

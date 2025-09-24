@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Login') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0">{{ _('Login to Your Account') }}</h2>
+                </div>
+                <div class="card-body p-4">
+                    <div class="mb-4 text-center">
+                        <i class="fas fa-user-circle fa-4x text-primary"></i>
+                    </div>
+                    
+                    <form method="post" class="needs-validation" novalidate>
+                        {{ form.hidden_tag() }}
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label">{{ form.email.label }}</label>
+                            {{ form.email(class="form-control", placeholder=_("Enter your email address")) }}
+                            {% if form.email.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.email.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label">{{ form.password.label }}</label>
+                            {{ form.password(class="form-control", placeholder=_("Enter your password")) }}
+                            {% if form.password.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.password.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="mb-4 d-flex justify-content-between align-items-center">
+                            <div class="form-check">
+                                {{ form.remember_me(class="form-check-input") }}
+                                <label class="form-check-label" for="remember_me">
+                                    {{ form.remember_me.label }}
+                                </label>
+                            </div>
+                            <div>
+                                <a href="{{ url_for('auth.forgot_password') }}" class="text-decoration-none">
+                                    {{ _('Forgot Password?') }}
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            {{ form.submit(class="btn btn-primary btn-lg") }}
+                        </div>
+                    </form>
+                    
+                    <div class="mt-4 text-center">
+                        <p>{{ _('Don\'t have an account?') }} <a href="{{ url_for('auth.register') }}" class="text-decoration-none">{{ _('Register here') }}</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card shadow-sm border-0 mt-4">
+                <div class="card-body">
+                    <div class="alert alert-info mb-0">
+                        <div class="d-flex">
+                            <div class="me-3">
+                                <i class="fas fa-info-circle fa-2x"></i>
+                            </div>
+                            <div>
+                                <h5 class="alert-heading">{{ _('Authentication Process') }}</h5>
+                                <p class="mb-0">{{ _('Our secure authentication system requires:') }}</p>
+                                <ul class="mb-0">
+                                    <li>{{ _('Email verification via confirmation link') }}</li>
+                                    <li>{{ _('Mobile verification via OTP') }}</li>
+                                    <li>{{ _('Aadhar verification for identity proof') }}</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

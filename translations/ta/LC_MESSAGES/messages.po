@@ -1,0 +1,240 @@
+# Tamil translations for Indian Government Schemes Finder.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-05-07 19:40+0000\n"
+"PO-Revision-Date: 2025-05-07 19:40+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ta\n"
+"Language-Team: ta <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Base template translations
+msgid "Indian Government Schemes Finder"
+msgstr "இந்திய அரசு திட்டங்கள் தேடி"
+
+msgid "Home"
+msgstr "முகப்பு"
+
+msgid "Office Locator"
+msgstr "அலுவலக இருப்பிட காட்டி"
+
+msgid "Language"
+msgstr "மொழி"
+
+msgid "Account"
+msgstr "கணக்கு"
+
+msgid "Profile"
+msgstr "சுயவிவரம்"
+
+msgid "Logout"
+msgstr "வெளியேறு"
+
+msgid "Login"
+msgstr "உள்நுழைக"
+
+msgid "Register"
+msgstr "பதிவு செய்க"
+
+msgid "Quick Links"
+msgstr "விரைவு இணைப்புகள்"
+
+msgid "Admin Panel"
+msgstr "நிர்வாக பலகை"
+
+msgid "Privacy Policy"
+msgstr "தனியுரிமைக் கொள்கை"
+
+msgid "Terms of Service"
+msgstr "சேவை விதிமுறைகள்"
+
+msgid "Contact"
+msgstr "தொடர்பு"
+
+#: Index page translations
+msgid "Discover government schemes and welfare programs you may be eligible for based on your profile. Get detailed information on benefits, eligibility, and application process."
+msgstr "உங்கள் சுயவிவரத்தின் அடிப்படையில் நீங்கள் தகுதியுள்ள அரசு திட்டங்கள் மற்றும் நலத்திட்டங்களைக் கண்டறியவும். நன்மைகள், தகுதி மற்றும் விண்ணப்ப செயல்முறை பற்றிய விரிவான தகவல்களைப் பெறுங்கள்."
+
+msgid "Select the type of schemes you are interested in to get started."
+msgstr "தொடங்குவதற்கு நீங்கள் ஆர்வமாக உள்ள திட்டங்களின் வகையைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Find schemes related to"
+msgstr "தொடர்புடைய திட்டங்களைக் கண்டறியவும்"
+
+msgid "Find Schemes"
+msgstr "திட்டங்களைக் கண்டறியவும்"
+
+msgid "Why Use This Service?"
+msgstr "இந்த சேவையை ஏன் பயன்படுத்த வேண்டும்?"
+
+msgid "Easy to Find"
+msgstr "கண்டுபிடிப்பது எளிது"
+
+msgid "Find all schemes you're eligible for in one place"
+msgstr "நீங்கள் தகுதி பெற்ற அனைத்து திட்டங்களையும் ஒரே இடத்தில் கண்டறியவும்"
+
+msgid "Personalized Results"
+msgstr "தனிப்பயனாக்கப்பட்ட முடிவுகள்"
+
+msgid "Results tailored to your specific circumstances"
+msgstr "உங்கள் குறிப்பிட்ட சூழ்நிலைகளுக்கு ஏற்ப தயாரிக்கப்பட்ட முடிவுகள்"
+
+msgid "Stay Updated"
+msgstr "புதுப்பிக்கப்பட்ட நிலையில் இருங்கள்"
+
+msgid "Get notified about new schemes you may be eligible for"
+msgstr "நீங்கள் தகுதிபெறக்கூடிய புதிய திட்டங்கள் பற்றி அறிவிப்புகளைப் பெறுங்கள்"
+
+msgid "Office Locator"
+msgstr "அலுவலக இருப்பிட காட்டி"
+
+msgid "Find nearest government offices to apply"
+msgstr "விண்ணப்பிக்க அருகிலுள்ள அரசு அலுவலகங்களைக் கண்டறியவும்"
+
+msgid "Frequently Asked Questions"
+msgstr "அடிக்கடி கேட்கப்படும் கேள்விகள்"
+
+msgid "How does this service work?"
+msgstr "இந்த சேவை எவ்வாறு செயல்படுகிறது?"
+
+msgid "Our service helps you find government schemes and welfare programs that you may be eligible for based on your profile information. Simply select the type of schemes you are interested in, provide your details, and we will show you a list of schemes that match your eligibility criteria."
+msgstr "எங்கள் சேவை உங்கள் சுயவிவர தகவலின் அடிப்படையில் நீங்கள் தகுதிபெறக்கூடிய அரசு திட்டங்கள் மற்றும் நலத்திட்டங்களைக் கண்டறிய உதவுகிறது. நீங்கள் ஆர்வமாக உள்ள திட்டங்களின் வகையைத் தேர்ந்தெடுத்து, உங்கள் விவரங்களை வழங்கவும், உங்கள் தகுதி அளவுகோல்களுடன் பொருந்தும் திட்டங்களின் பட்டியலை நாங்கள் காட்டுவோம்."
+
+msgid "Is my information secure?"
+msgstr "எனது தகவல் பாதுகாப்பானதா?"
+
+msgid "Yes, your information is secure. We do not share your personal information with third parties. Your data is only used to find schemes that match your eligibility criteria. If you opt in for email notifications, we will use your email address to send you updates about new schemes you may be eligible for."
+msgstr "ஆம், உங்கள் தகவல் பாதுகாப்பானது. நாங்கள் உங்கள் தனிப்பட்ட தகவல்களை மூன்றாம் தரப்பினருடன் பகிர்ந்து கொள்ளவில்லை. உங்கள் தகுதி அளவுகோல்களுடன் பொருந்தும் திட்டங்களைக் கண்டுபிடிக்க மட்டுமே உங்கள் தரவு பயன்படுத்தப்படுகிறது. மின்னஞ்சல் அறிவிப்புகளுக்கு நீங்கள் தேர்வு செய்தால், நீங்கள் தகுதிபெறக்கூடிய புதிய திட்டங்கள் பற்றிய புதுப்பிப்புகளை உங்களுக்கு அனுப்ப உங்கள் மின்னஞ்சல் முகவரியைப் பயன்படுத்துவோம்."
+
+msgid "How can I apply for these schemes?"
+msgstr "இந்த திட்டங்களுக்கு நான் எவ்வாறு விண்ணப்பிக்க முடியும்?"
+
+msgid "Each scheme has its own application process. After finding eligible schemes, you can click on a scheme to view detailed information, including steps to apply, required documents, and official website links. You can also use our Office Locator to find the nearest government offices where you can apply for these schemes."
+msgstr "ஒவ்வொரு திட்டத்திற்கும் அதன் சொந்த விண்ணப்ப செயல்முறை உள்ளது. தகுதியான திட்டங்களைக் கண்டறிந்த பிறகு, விண்ணப்பிக்க படிகள், தேவையான ஆவணங்கள் மற்றும் அதிகாரப்பூர்வ இணையதள இணைப்புகள் உள்ளிட்ட விரிவான தகவல்களைப் பார்க்க ஒரு திட்டத்தைக் கிளிக் செய்யலாம். இந்த திட்டங்களுக்கு விண்ணப்பிக்கக்கூடிய அருகிலுள்ள அரசு அலுவலகங்களைக் கண்டறிய எங்கள் அலுவலக இருப்பிட காட்டியைப் பயன்படுத்தலாம்."
+
+msgid "What if I'm not eligible for any schemes?"
+msgstr "நான் எந்தத் திட்டங்களுக்கும் தகுதி பெறவில்லை என்றால் என்ன?"
+
+msgid "If you're not eligible for any schemes based on your current profile, we recommend checking back regularly as new schemes are introduced frequently. You can also subscribe to our notification service to get updates about new schemes that you may be eligible for in the future."
+msgstr "உங்கள் தற்போதைய சுயவிவரத்தின் அடிப்படையில் நீங்கள் எந்தத் திட்டங்களுக்கும் தகுதி பெறவில்லை என்றால், புதிய திட்டங்கள் அடிக்கடி அறிமுகப்படுத்தப்படுவதால் தொடர்ந்து சரிபார்க்க பரிந்துரைக்கிறோம். எதிர்காலத்தில் நீங்கள் தகுதிபெறக்கூடிய புதிய திட்டங்கள் பற்றிய புதுப்பிப்புகளைப் பெற எங்கள் அறிவிப்பு சேவைக்கு சந்தா செலுத்தலாம்."
+
+#: Scheme types translations
+msgid "General Schemes"
+msgstr "பொது திட்டங்கள்"
+
+msgid "Female Welfare"
+msgstr "பெண்கள் நலன்"
+
+msgid "Agriculture & Farming"
+msgstr "விவசாயம் & பண்ணை வளர்ப்பு"
+
+msgid "Education & Scholarship"
+msgstr "கல்வி & உதவித்தொகை"
+
+msgid "Healthcare & Medical"
+msgstr "சுகாதாரம் & மருத்துவம்"
+
+msgid "Housing & Shelter"
+msgstr "வீட்டு வசதி & தங்குமிடம்"
+
+msgid "Business & Startups"
+msgstr "வணிகம் & தொடக்க நிறுவனங்கள்"
+
+msgid "Employment & Skill"
+msgstr "வேலைவாய்ப்பு & திறன்"
+
+msgid "Pension & Retirement"
+msgstr "ஓய்வூதியம் & பணி ஓய்வு"
+
+msgid "Disability Welfare"
+msgstr "மாற்றுத்திறனாளிகள் நலன்"
+
+#: Office Locator translations
+msgid "Government Office Locator"
+msgstr "அரசு அலுவலக இருப்பிட காட்டி"
+
+msgid "Find Offices"
+msgstr "அலுவலகங்களைக் கண்டறியவும்"
+
+msgid "Location"
+msgstr "இருப்பிடம்"
+
+msgid "All Locations"
+msgstr "அனைத்து இருப்பிடங்கள்"
+
+msgid "Chennai"
+msgstr "சென்னை"
+
+msgid "Thiruporur"
+msgstr "திருப்போரூர்"
+
+msgid "Padur"
+msgstr "படூர்"
+
+msgid "Office Type"
+msgstr "அலுவலக வகை"
+
+msgid "All Types"
+msgstr "அனைத்து வகைகள்"
+
+msgid "District Collector Office"
+msgstr "மாவட்ட ஆட்சியர் அலுவலகம்"
+
+msgid "Tehsil/Taluka Office"
+msgstr "வட்டாட்சியர் அலுவலகம்"
+
+msgid "Municipal Office"
+msgstr "நகராட்சி அலுவலகம்"
+
+msgid "Panchayat Office"
+msgstr "ஊராட்சி அலுவலகம்"
+
+msgid "Agriculture Department"
+msgstr "வேளாண்மைத் துறை"
+
+msgid "Education Department"
+msgstr "கல்வித் துறை"
+
+msgid "Government School"
+msgstr "அரசு பள்ளி"
+
+msgid "Health Department"
+msgstr "சுகாதாரத் துறை"
+
+msgid "Government Hospital"
+msgstr "அரசு மருத்துவமனை"
+
+msgid "Social Welfare Department"
+msgstr "சமூக நலத் துறை"
+
+msgid "Use my current location"
+msgstr "எனது தற்போதைய இருப்பிடத்தைப் பயன்படுத்து"
+
+msgid "Office Locations"
+msgstr "அலுவலக இருப்பிடங்கள்"
+
+msgid "Found Offices"
+msgstr "கண்டறியப்பட்ட அலுவலகங்கள்"
+
+msgid "Office Name"
+msgstr "அலுவலகத்தின் பெயர்"
+
+msgid "Address"
+msgstr "முகவரி"
+
+msgid "Opening Hours"
+msgstr "திறந்திருக்கும் நேரம்"
+
+msgid "Actions"
+msgstr "செயல்கள்"
+
+msgid "No government offices found with the selected criteria."
+msgstr "தேர்ந்தெடுக்கப்பட்ட அளவுகோல்களுடன் எந்த அரசு அலுவலகங்களும் கண்டறியப்படவில்லை."

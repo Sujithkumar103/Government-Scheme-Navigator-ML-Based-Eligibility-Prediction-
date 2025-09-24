@@ -1,0 +1,209 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Register') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0">{{ _('Create Your Account') }}</h2>
+                </div>
+                <div class="card-body p-4">
+                    <div class="mb-4 text-center">
+                        <i class="fas fa-user-plus fa-3x text-primary"></i>
+                        <p class="text-muted mt-2">{{ _('Register to find eligible government schemes tailored to your profile') }}</p>
+                    </div>
+                    
+                    <form method="post" class="needs-validation" novalidate>
+                        {{ form.hidden_tag() }}
+                        
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="username" class="form-label">{{ form.username.label }} <span class="text-danger">*</span></label>
+                                {{ form.username(class="form-control", placeholder=_("Choose a username")) }}
+                                {% if form.username.errors %}
+                                    <div class="invalid-feedback d-block">
+                                        {% for error in form.username.errors %}
+                                            {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                                <small class="form-text text-muted">{{ _('Username can contain letters, numbers, dots and underscores') }}</small>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">{{ form.email.label }} <span class="text-danger">*</span></label>
+                                {{ form.email(class="form-control", placeholder=_("Enter your email address")) }}
+                                {% if form.email.errors %}
+                                    <div class="invalid-feedback d-block">
+                                        {% for error in form.email.errors %}
+                                            {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                                <small class="form-text text-muted">{{ _('We\'ll send a verification link to this email') }}</small>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="mobile" class="form-label">{{ form.mobile.label }} <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <span class="input-group-text">+91</span>
+                                {{ form.mobile(class="form-control", placeholder=_("Enter your 10-digit mobile number")) }}
+                            </div>
+                            {% if form.mobile.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.mobile.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                            <small class="form-text text-muted">{{ _('You\'ll receive an OTP on this number for verification') }}</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="aadhar_number" class="form-label">{{ form.aadhar_number.label }} <small class="text-muted">({{ _('Optional') }})</small></label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-id-card"></i></span>
+                                {{ form.aadhar_number(class="form-control", placeholder=_("Enter your 12-digit Aadhar number")) }}
+                            </div>
+                            {% if form.aadhar_number.errors %}
+                                <div class="invalid-feedback d-block">
+                                    {% for error in form.aadhar_number.errors %}
+                                        {{ error }}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+                            <small class="form-text text-muted">{{ _('Providing your Aadhar helps us find more relevant government schemes for you') }}</small>
+                        </div>
+                        
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="password" class="form-label">{{ form.password.label }} <span class="text-danger">*</span></label>
+                                {{ form.password(class="form-control", placeholder=_("Create a strong password")) }}
+                                {% if form.password.errors %}
+                                    <div class="invalid-feedback d-block">
+                                        {% for error in form.password.errors %}
+                                            {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                                <small class="form-text text-muted">{{ _('Minimum 8 characters') }}</small>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="confirm_password" class="form-label">{{ form.confirm_password.label }} <span class="text-danger">*</span></label>
+                                {{ form.confirm_password(class="form-control", placeholder=_("Confirm your password")) }}
+                                {% if form.confirm_password.errors %}
+                                    <div class="invalid-feedback d-block">
+                                        {% for error in form.confirm_password.errors %}
+                                            {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="form-check">
+                                {{ form.accept_tos(class="form-check-input") }}
+                                <label class="form-check-label" for="accept_tos">
+                                    {{ form.accept_tos.label }}
+                                </label>
+                                {% if form.accept_tos.errors %}
+                                    <div class="invalid-feedback d-block">
+                                        {% for error in form.accept_tos.errors %}
+                                            {{ error }}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3 text-center">
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle me-2"></i>
+                                {{ _('After registration, you can immediately access all features. Providing your Aadhar number is optional but helps us identify more relevant schemes for you.') }}
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            {{ form.submit(class="btn btn-primary btn-lg") }}
+                        </div>
+                    </form>
+                    
+                    <div class="mt-4 text-center">
+                        <p>{{ _('Already have an account?') }} <a href="{{ url_for('auth.login') }}" class="text-decoration-none">{{ _('Login here') }}</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Mobile number validation
+        const mobileInput = document.getElementById('mobile');
+        if(mobileInput) {
+            mobileInput.addEventListener('input', function() {
+                this.value = this.value.replace(/[^0-9]/g, '');
+                
+                // Limit to 10 digits
+                if(this.value.length > 10) {
+                    this.value = this.value.slice(0, 10);
+                }
+            });
+        }
+        
+        // Aadhar number validation
+        const aadharInput = document.getElementById('aadhar_number');
+        if(aadharInput) {
+            aadharInput.addEventListener('input', function() {
+                this.value = this.value.replace(/[^0-9]/g, '');
+                
+                // Limit to 12 digits
+                if(this.value.length > 12) {
+                    this.value = this.value.slice(0, 12);
+                }
+            });
+        }
+        
+        // Password strength indicator
+        const passwordInput = document.getElementById('password');
+        const strengthIndicator = document.createElement('div');
+        strengthIndicator.className = 'progress mt-2';
+        strengthIndicator.style.height = '5px';
+        strengthIndicator.innerHTML = '<div class="progress-bar" role="progressbar" style="width: 0%"></div>';
+        
+        if(passwordInput) {
+            passwordInput.parentNode.appendChild(strengthIndicator);
+            const progressBar = strengthIndicator.querySelector('.progress-bar');
+            
+            passwordInput.addEventListener('input', function() {
+                // Simple password strength check
+                let strength = 0;
+                
+                if (this.value.length >= 8) strength += 25;
+                if (this.value.match(/[A-Z]/)) strength += 25;
+                if (this.value.match(/[0-9]/)) strength += 25;
+                if (this.value.match(/[^A-Za-z0-9]/)) strength += 25;
+                
+                progressBar.style.width = strength + '%';
+                
+                if (strength < 50) {
+                    progressBar.className = 'progress-bar bg-danger';
+                } else if (strength < 75) {
+                    progressBar.className = 'progress-bar bg-warning';
+                } else {
+                    progressBar.className = 'progress-bar bg-success';
+                }
+            });
+        }
+    });
+</script>
+{% endblock %}

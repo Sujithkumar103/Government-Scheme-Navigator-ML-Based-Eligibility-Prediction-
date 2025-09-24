@@ -1,0 +1,139 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}{{ _('Admin Dashboard') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-header d-flex justify-content-between align-items-center bg-primary text-white">
+                <h3 class="mb-0"><i class="fas fa-tachometer-alt me-2"></i>{{ _('Admin Dashboard') }}</h3>
+                <a href="{{ url_for('admin.logout') }}" class="btn btn-light btn-sm">
+                    <i class="fas fa-sign-out-alt me-1"></i>{{ _('Logout') }}
+                </a>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <div class="card shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-clipboard-list text-primary fa-3x mb-3"></i>
+                                <h5>{{ _('Total Schemes') }}</h5>
+                                <p class="h3 mb-0">{{ schemes|length }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-users text-success fa-3x mb-3"></i>
+                                <h5>{{ _('Active Subscriptions') }}</h5>
+                                <p class="h3 mb-0">{{ subscriptions_count }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-envelope text-info fa-3x mb-3"></i>
+                                <h5>{{ _('Email Logs') }}</h5>
+                                <a href="{{ url_for('admin.email_logs') }}" class="btn btn-info">
+                                    <i class="fas fa-eye me-2"></i>{{ _('View Logs') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-plus-circle text-danger fa-3x mb-3"></i>
+                                <h5>{{ _('Add New Scheme') }}</h5>
+                                <a href="{{ url_for('admin.add_scheme') }}" class="btn btn-primary">
+                                    <i class="fas fa-plus me-2"></i>{{ _('Add Scheme') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-12">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="fas fa-list me-2"></i>{{ _('Manage Schemes') }}</h4>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th>{{ _('ID') }}</th>
+                                <th>{{ _('Name') }}</th>
+                                <th>{{ _('Type') }}</th>
+                                <th>{{ _('Department') }}</th>
+                                <th>{{ _('Age Range') }}</th>
+                                <th>{{ _('Max Income') }}</th>
+                                <th>{{ _('State') }}</th>
+                                <th>{{ _('Actions') }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for scheme in schemes %}
+                            <tr>
+                                <td>{{ scheme.id }}</td>
+                                <td>{{ scheme.name }}</td>
+                                <td><span class="badge bg-info">{{ scheme.scheme_type }}</span></td>
+                                <td>{{ scheme.department }}</td>
+                                <td>{{ scheme.eligibility_age_min }} - {{ scheme.eligibility_age_max }}</td>
+                                <td>₹{{ scheme.eligibility_income_max|int }}</td>
+                                <td>{{ scheme.eligibility_state }}</td>
+                                <td>
+                                    <div class="btn-group btn-group-sm" role="group">
+                                        <a href="{{ url_for('admin.edit_scheme', id=scheme.id) }}" class="btn btn-warning">
+                                            <i class="fas fa-edit"></i>
+                                        </a>
+                                        <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal{{ scheme.id }}">
+                                            <i class="fas fa-trash-alt"></i>
+                                        </button>
+                                    </div>
+                                    
+                                    <!-- Delete Confirmation Modal -->
+                                    <div class="modal fade" id="deleteModal{{ scheme.id }}" tabindex="-1" aria-labelledby="deleteModalLabel{{ scheme.id }}" aria-hidden="true">
+                                        <div class="modal-dialog">
+                                            <div class="modal-content">
+                                                <div class="modal-header bg-danger text-white">
+                                                    <h5 class="modal-title" id="deleteModalLabel{{ scheme.id }}">{{ _('Confirm Delete') }}</h5>
+                                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                </div>
+                                                <div class="modal-body">
+                                                    <p>{{ _('Are you sure you want to delete the scheme') }} <strong>{{ scheme.name }}</strong>?</p>
+                                                    <p class="text-danger">{{ _('This action cannot be undone.') }}</p>
+                                                </div>
+                                                <div class="modal-footer">
+                                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ _('Cancel') }}</button>
+                                                    <form action="{{ url_for('admin.delete_scheme', id=scheme.id) }}" method="post">
+                                                        <button type="submit" class="btn btn-danger">{{ _('Delete') }}</button>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                
+                {% if not schemes %}
+                <div class="alert alert-info text-center">
+                    <i class="fas fa-info-circle me-2"></i>{{ _('No schemes have been added yet. Use the "Add Scheme" button to add a new government scheme.') }}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

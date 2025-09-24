@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Email Sent') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0">{{ _('Email Sent') }}</h2>
+                </div>
+                <div class="card-body p-4 text-center">
+                    <div class="mb-4">
+                        <i class="fas fa-paper-plane fa-4x text-primary"></i>
+                    </div>
+                    
+                    <h4>{{ _('Check your inbox') }}</h4>
+                    
+                    <p class="mb-4">
+                        {{ _('We\'ve sent an email to') }} <strong>{{ email }}</strong>.
+                        {{ _('Please check your inbox and follow the instructions in the email.') }}
+                    </p>
+                    
+                    <div class="alert alert-info" role="alert">
+                        <i class="fas fa-info-circle me-2"></i>
+                        {{ _('If you don\'t see the email in your inbox, please check your spam or junk folder.') }}
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="{{ url_for('index') }}" class="btn btn-primary">
+                            <i class="fas fa-home me-2"></i>{{ _('Return to Home') }}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

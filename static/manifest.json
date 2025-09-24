@@ -1,0 +1,39 @@
+{
+  "name": "Indian Government Schemes Finder",
+  "short_name": "Schemes Finder",
+  "description": "Find Indian government schemes you're eligible for based on your profile",
+  "lang": "en-US",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0275d8",
+  "background_color": "#f8f9fa",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/static/icons/app-icon-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/app-icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/app-icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

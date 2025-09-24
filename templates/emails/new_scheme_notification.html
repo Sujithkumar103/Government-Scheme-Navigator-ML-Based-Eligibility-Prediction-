@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Eligible Scheme</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .header img {
+            max-width: 150px;
+            height: auto;
+        }
+        .content {
+            padding: 20px 0;
+        }
+        .scheme-details {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0275d8;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Indian Government Schemes Finder</h1>
+        </div>
+        <div class="content">
+            <h2>New Eligible Scheme</h2>
+            <p>Hello {{ name }},</p>
+            <p>We're pleased to inform you about a new government scheme that you may be eligible for:</p>
+            
+            <div class="scheme-details">
+                <h3>{{ scheme.name }}</h3>
+                <p><strong>Department:</strong> {{ scheme.department }}</p>
+                <p><strong>Type:</strong> {{ scheme.scheme_type }}</p>
+                <p>{{ scheme.description }}</p>
+                
+                <h4>Benefits:</h4>
+                <ul>
+                    {% for benefit in scheme.benefits.split('\n') %}
+                        <li>{{ benefit }}</li>
+                    {% endfor %}
+                </ul>
+                
+                <h4>Documents Required:</h4>
+                <ul>
+                    {% for document in scheme.documents_required.split('\n') %}
+                        <li>{{ document }}</li>
+                    {% endfor %}
+                </ul>
+                
+                <p><a href="{{ scheme.website }}" class="button">Visit Official Website</a></p>
+            </div>
+            
+            <p>We recommend checking your eligibility and applying soon as some schemes have limited enrollment periods.</p>
+            
+            <p>Thank you,<br>
+            The Indian Government Schemes Finder Team</p>
+        </div>
+        <div class="footer">
+            <p>This is an automated message, please do not reply to this email.</p>
+            <p>If you wish to unsubscribe from these notifications, please update your preferences in your account settings.</p>
+            <p>&copy; 2023 Indian Government Schemes Finder. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

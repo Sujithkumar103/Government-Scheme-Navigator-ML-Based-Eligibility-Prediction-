@@ -1,0 +1,149 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Select Scheme Type') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <div class="card shadow-lg border-0 mb-5">
+            <div class="card-header bg-primary text-white">
+                <h2 class="text-center mb-0">{{ _('Select Scheme Type') }}</h2>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-info shadow-sm">
+                    <i class="fas fa-info-circle me-2"></i>
+                    {{ _('Select a scheme type below to find government schemes you may be eligible for.') }}
+                </div>
+                
+                <div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+                    <!-- General Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-users text-primary fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('General Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes available to eligible citizens across categories.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='General') }}" class="btn btn-primary shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Female Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-female text-danger fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Female Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes specifically designed for women and girls.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Female') }}" class="btn btn-danger shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Agriculture Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-tractor text-success fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Agriculture Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for farmers and agricultural activities.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Agriculture') }}" class="btn btn-success shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-graduation-cap text-info fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Education Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for students, education and skill development.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Education') }}" class="btn btn-info shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Healthcare Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-heartbeat text-danger fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Healthcare Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for healthcare, insurance and medical benefits.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Healthcare') }}" class="btn btn-danger shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Employment Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-briefcase text-secondary fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Employment Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for employment, entrepreneurship and skill training.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Employment') }}" class="btn btn-secondary shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Housing Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-home text-warning fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Housing Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for housing, home loans and property assistance.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Housing') }}" class="btn btn-warning shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pension Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-user-shield text-info fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Pension Schemes') }}</h4>
+                                <p class="card-text">{{ _('Government schemes for retirement, pension and social security.') }}</p>
+                                <a href="{{ url_for('routes.user_form', scheme_type='Pension') }}" class="btn btn-info shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Welfare Schemes -->
+                    <div class="col">
+                        <div class="card h-100 scheme-type-card border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-th-list text-primary fa-3x mb-3"></i>
+                                <h4 class="card-title">{{ _('Welfare Schemes') }}</h4>
+                                <p class="card-text">{{ _('Social welfare and assistance schemes') }}</p>
+                                <a href="{{ url_for('routes.user_form') }}" class="btn btn-primary shadow-sm stretched-link">
+                                    <i class="fas fa-arrow-right me-2"></i>{{ _('Select') }}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

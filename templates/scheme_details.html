@@ -1,0 +1,166 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ scheme.name }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mb-5">
+    <div class="col-md-10">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h2 class="mb-0">{{ scheme.name }}</h2>
+                    <span class="badge bg-light text-dark fs-6">{{ scheme.scheme_type }}</span>
+                </div>
+            </div>
+            <div class="card-body p-4">
+                <!-- Scheme Overview -->
+                <div class="mb-4">
+                    <h4 class="border-bottom pb-2"><i class="fas fa-info-circle me-2"></i>{{ _('Scheme Overview') }}</h4>
+                    <p class="lead">{{ scheme.description }}</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <h5 class="card-title"><i class="fas fa-building me-2"></i>{{ _('Department') }}</h5>
+                                    <p class="card-text">{{ scheme.department }}</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <h5 class="card-title"><i class="fas fa-globe me-2"></i>{{ _('Official Website') }}</h5>
+                                    <a href="{{ scheme.website }}" class="card-text" target="_blank">{{ scheme.website }}</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Eligibility Criteria -->
+                <div class="mb-4">
+                    <h4 class="border-bottom pb-2"><i class="fas fa-check-circle me-2"></i>{{ _('Eligibility Criteria') }}</h4>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card mb-3">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-birthday-cake fa-2x text-primary mb-3"></i>
+                                    <h5 class="card-title">{{ _('Age') }}</h5>
+                                    <p class="card-text">{{ scheme.eligibility_age_min }} - {{ scheme.eligibility_age_max }} {{ _('years') }}</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card mb-3">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-rupee-sign fa-2x text-primary mb-3"></i>
+                                    <h5 class="card-title">{{ _('Income Limit') }}</h5>
+                                    <p class="card-text">
+                                        {% if scheme.eligibility_income_max == 0 %}
+                                            {{ _('No income limit') }}
+                                        {% else %}
+                                            {{ _('Up to') }} ₹{{ scheme.eligibility_income_max|int }} {{ _('per annum') }}
+                                        {% endif %}
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card mb-3">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                                    <h5 class="card-title">{{ _('State') }}</h5>
+                                    <p class="card-text">
+                                        {% if scheme.eligibility_state == 'All' %}
+                                            {{ _('All States/UTs') }}
+                                        {% else %}
+                                            {{ scheme.eligibility_state }}
+                                        {% endif %}
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body text-center">
+                            <i class="fas fa-user-friends fa-2x text-primary mb-3"></i>
+                            <h5 class="card-title">{{ _('Marital Status') }}</h5>
+                            <p class="card-text">
+                                {% if scheme.eligibility_marital_status == 'Any' %}
+                                    {{ _('Any marital status') }}
+                                {% else %}
+                                    {{ scheme.eligibility_marital_status }}
+                                {% endif %}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Benefits -->
+                <div class="mb-4">
+                    <h4 class="border-bottom pb-2"><i class="fas fa-gift me-2"></i>{{ _('Benefits') }}</h4>
+                    {% if benefits %}
+                        <ul class="list-group">
+                            {% for benefit in benefits %}
+                                <li class="list-group-item"><i class="fas fa-check-circle text-success me-2"></i>{{ benefit }}</li>
+                            {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="text-muted">{{ _('No specific benefits listed.') }}</p>
+                    {% endif %}
+                </div>
+                
+                <!-- Documents Required -->
+                <div class="mb-4">
+                    <h4 class="border-bottom pb-2"><i class="fas fa-file-alt me-2"></i>{{ _('Documents Required') }}</h4>
+                    {% if documents_required %}
+                        <div class="row">
+                            {% for document in documents_required %}
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <i class="fas fa-file text-primary me-3"></i>
+                                        <span>{{ document }}</span>
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        <p class="text-muted">{{ _('No specific documents listed. Please check the official website for requirements.') }}</p>
+                    {% endif %}
+                </div>
+                
+                <!-- How to Apply -->
+                <div class="mb-4">
+                    <h4 class="border-bottom pb-2"><i class="fas fa-clipboard-list me-2"></i>{{ _('How to Apply') }}</h4>
+                    {% if steps_to_apply %}
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <ol class="list-group list-group-numbered">
+                                    {% for step in steps_to_apply %}
+                                        <li class="list-group-item border-0">{{ step }}</li>
+                                    {% endfor %}
+                                </ol>
+                            </div>
+                        </div>
+                    {% else %}
+                        <p class="text-muted">{{ _('Application steps not specified. Please visit the official website for details.') }}</p>
+                    {% endif %}
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="text-center mt-5">
+                    <a href="{{ scheme.website }}" class="btn btn-primary btn-lg me-2" target="_blank">
+                        <i class="fas fa-external-link-alt me-2"></i>{{ _('Visit Official Website') }}
+                    </a>
+                    <a href="{{ url_for('routes.office_locator', state=scheme.eligibility_state if scheme.eligibility_state != 'All' else '') }}" class="btn btn-info btn-lg me-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>{{ _('Find Nearest Office') }}
+                    </a>
+                    <a href="{{ url_for('routes.schemes_list') }}" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-arrow-left me-2"></i>{{ _('Back to Results') }}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

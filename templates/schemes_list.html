@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Eligible Schemes') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mb-4">
+    <div class="col-md-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white">
+                <h2 class="text-center mb-0">{{ _('Your Eligible Government Schemes') }}</h2>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-info">
+                    <div class="row align-items-center">
+                        <div class="col-md-1 text-center">
+                            <i class="fas fa-user-circle fa-3x"></i>
+                        </div>
+                        <div class="col-md-11">
+                            <h5 class="mb-1">{{ _('Profile Summary') }}</h5>
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <strong>{{ _('Name') }}:</strong> {{ user_data.name }}
+                                </div>
+                                <div class="col-md-3">
+                                    <strong>{{ _('Age') }}:</strong> {{ user_data.age }} {{ _('years') }}
+                                </div>
+                                <div class="col-md-3">
+                                    <strong>{{ _('Income') }}:</strong> ₹{{ user_data.salary|int }}
+                                </div>
+                                <div class="col-md-3">
+                                    <strong>{{ _('State') }}:</strong> {{ user_data.state }}
+                                </div>
+                                <div class="col-md-3">
+                                    <strong>{{ _('State') }}:</strong> {{ user_data.education }}
+                                </div>
+                                <div class="col-md-3">
+                                    <strong>{{ _('State') }}:</strong> {{ user_data.caste }}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Eligible Schemes -->
+                {% if schemes %}
+                    <h4 class="mt-4 mb-3">{{ _('We found') }} {{ schemes|length }} {{ _('scheme(s) you may be eligible for:') }}</h4>
+                    
+                    <div class="row row-cols-1 row-cols-md-2 g-4 mb-4">
+                        {% for scheme in schemes %}
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-header bg-primary text-white">
+                                    <h5 class="card-title mb-0">{{ scheme.name }}</h5>
+                                </div>
+                                <div class="card-body">
+                                    <span class="badge bg-info mb-2">{{ scheme.scheme_type }}</span>
+                                    <p class="card-text">{{ scheme.description|truncate(150) }}</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted">{{ _('Department') }}: {{ scheme.department }}</small>
+                                        <a href="{{ url_for('routes.scheme_details', scheme_id=scheme.id) }}" class="btn btn-primary">
+                                            <i class="fas fa-info-circle me-1"></i> {{ _('View Details') }}
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <div class="text-center py-5">
+                        <i class="fas fa-search fa-4x text-muted mb-3"></i>
+                        <h4>{{ _('No Eligible Schemes Found') }}</h4>
+                        <p class="text-muted">{{ _('We couldn\'t find any schemes matching your criteria. Try again with different parameters or check back later as new schemes are added regularly.') }}</p>
+                        <a href="{{ url_for('routes.index') }}" class="btn btn-primary mt-3">
+                            <i class="fas fa-redo me-2"></i>{{ _('Try Again') }}
+                        </a>
+                    </div>
+                {% endif %}
+                
+                <div class="text-center mt-4">
+                    <a href="{{ url_for('routes.index') }}" class="btn btn-secondary btn-lg me-2">
+                        <i class="fas fa-home me-2"></i>{{ _('Back to Home') }}
+                    </a>
+                    <a href="{{ url_for('routes.office_locator', state=user_data.state) }}" class="btn btn-primary btn-lg">
+                        <i class="fas fa-map-marker-alt me-2"></i>{{ _('Find Government Offices Near You') }}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

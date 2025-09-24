@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ _('Admin Login') }} - {{ _('Indian Government Schemes Finder') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white">
+                <h2 class="text-center mb-0">{{ _('Admin Login') }}</h2>
+            </div>
+            <div class="card-body p-4">
+                <div class="mb-4 text-center">
+                    <i class="fas fa-user-shield fa-4x text-primary"></i>
+                </div>
+                
+                <form method="post" class="needs-validation" novalidate>
+                    {{ form.hidden_tag() }}
+                    
+                    <div class="mb-3">
+                        <label for="username" class="form-label">{{ form.username.label }}</label>
+                        {{ form.username(class="form-control", placeholder=_("Enter administrator username")) }}
+                        {% if form.username.errors %}
+                            <div class="invalid-feedback d-block">
+                                {% for error in form.username.errors %}
+                                    {{ error }}
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="password" class="form-label">{{ form.password.label }}</label>
+                        {{ form.password(class="form-control", placeholder=_("Enter administrator password")) }}
+                        {% if form.password.errors %}
+                            <div class="invalid-feedback d-block">
+                                {% for error in form.password.errors %}
+                                    {{ error }}
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        {{ form.submit(class="btn btn-primary btn-lg px-5") }}
+                    </div>
+                </form>
+                
+                <div class="mt-4 text-center">
+                    <a href="{{ url_for('routes.index') }}" class="text-decoration-none">
+                        <i class="fas fa-arrow-left me-1"></i> {{ _('Back to Home') }}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
